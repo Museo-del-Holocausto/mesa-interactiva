@@ -4,7 +4,6 @@ import { Mitos } from '@/modules/Mitos.js';
 import { Contradicciones } from '@/modules/Contradicciones.js';
 import { Escala } from '@/modules/Escala.js';
 import { Decidir } from '@/modules/Decidir.js';
-import { Combinar } from '@/modules/Combinar.js';
 import { Estimar } from '@/modules/Estimar.js';
 import { Alcance } from '@/modules/Alcance.js';
 import { Desmentido } from '@/modules/Desmentido.js';
@@ -18,7 +17,7 @@ import { Reloj } from '@/modules/Reloj.js';
 import { Espera } from '@/modules/Espera.js';
 import eje1definir from '@/content/es/eje1-definir.json';
 import eje1trivia from '@/content/es/eje1-trivia.json';
-import eje2combinar from '@/content/es/eje2-combinar.json';
+import eje2personas from '@/content/es/eje2-personas.json';
 import eje2estimar from '@/content/es/eje2-estimar.json';
 import eje2que from '@/content/es/eje2-que.json';
 import eje2trivia from '@/content/es/eje2-trivia.json';
@@ -63,7 +62,7 @@ export const MODULES = {
   'eje-1-definir': (onExit) => new Definir(eje1definir, onExit),
   'eje-1-trivia': (onExit) => new Trivia(eje1trivia, onExit),
   'eje-2-que': (onExit) => new Contenedores(eje2que, onExit),
-  'eje-2-combinar': (onExit) => new Combinar(eje2combinar, onExit),
+  'eje-2-personas': (onExit) => new Vidas(eje2personas, onExit),
   'eje-2-estimar': (onExit) => new Estimar(eje2estimar, onExit),
   'eje-2-trivia': (onExit) => new Trivia(eje2trivia, onExit),
   'eje-3-mitos': (onExit) => new Mitos(eje3mitos, onExit),

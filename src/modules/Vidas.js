@@ -47,6 +47,8 @@ export class Vidas {
     const t = this.#data.ui;
     const root = document.createElement('div');
     root.className = 'vid';
+    // Pocas personas: retratos más grandes en menos columnas.
+    if (this.#data.columnas) root.dataset.cols = String(this.#data.columnas);
 
     root.innerHTML = `
       <section class="vid__scene" data-scene="intro">
@@ -146,7 +148,19 @@ export class Vidas {
 
     const dl = this.el.querySelector('.vid__fields');
     dl.replaceChildren();
-    for (const field of this.#data.fields) {
+    // Ficha libre: renglones sueltos, sin rótulos. La usa el Eje 2, donde el
+    // contenido describe a cada persona en frases y no por campos fijos.
+    if (persona.items) {
+      const ul = document.createElement('ul');
+      ul.className = 'vid__items';
+      for (const text of persona.items) {
+        const li = document.createElement('li');
+        li.textContent = text;
+        ul.append(li);
+      }
+      dl.append(ul);
+    }
+    for (const field of this.#data.fields ?? []) {
       const value = persona[field.k];
       const falta = !value;
       const row = document.createElement('div');

@@ -18,3 +18,11 @@ Casos en los que aplicar el texto literal de las sugerencias (Docs, 23/10 al 1/1
 - Pedido: Bruno (23/10) reescribió la definición de la pantalla 1: «…discriminación, hostilidad y odio dirigido…».
 - Problema: el subtítulo del eje en el menú tenía otra versión, «…discriminación, odio y hostilidad dirigida…», y se ven una atrás de la otra.
 - Qué se hizo: el menú usa ahora la redacción de Bruno.
+
+## Eje 2 — ¿Quiénes son los judíos?
+
+**4. El armador de identidades se reemplaza por las fichas de Bruno**
+- Pedido: Fede (16/9) preguntó por retomar la propuesta original de Bruno. Bruno (23/10) dejó una contrapropuesta: elegir a la persona y no las características; tocar un retrato abre una tarjeta (Clara, Isaac, Lea, Moshé, con sus textos). El armador además recibió observaciones por inconsistencias.
+- Qué se hizo: «Una identidad, muchas formas» pasa a ser un mosaico de cuatro retratos; al tocar uno se ve su tarjeta con el texto literal de Bruno. Debajo de los retratos queda el cierre del documento original: «La apariencia no permite conocer…».
+- Redacción nuestra (no la mandaron): pantalla de entrada «Cuatro personas judías. / Tocá cada retrato para conocer a cada una.» y el subtítulo del menú.
+- Fotos: no las mandaron. Las cuatro son retratos generados con IA (personas inventadas), sin ningún rasgo o símbolo que indique que son judías, para que la pregunta «¿Podías saber todo esto solamente mirando sus rostros?» siga teniendo sentido. El museo tiene que estar al tanto; se sugiere un rótulo tipo «Imágenes ilustrativas».

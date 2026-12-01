@@ -2437,6 +2437,31 @@
   color: var(--ink-500);
 }
 
+/* Cuatro personas (Eje 2): dos columnas, retratos más grandes. */
+.vid[data-cols='2'] .vid__grid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.vid[data-cols='2'] .vid__tilename {
+  font-size: 22px;
+}
+
+.vid__items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.vid__items li {
+  padding: 12px 0;
+  border-top: 1px solid var(--ink-600);
+  font-size: 26px;
+  font-weight: 300;
+  line-height: 1.36;
+  color: var(--ink-100);
+}
+
 /* Va debajo de la grilla y no en la ficha: con retrato, la ficha más larga
    (los Bibas) se pasaba del lienzo. */
 .vid__rights {

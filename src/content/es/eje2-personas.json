@@ -1,0 +1,64 @@
+{
+  "id": "eje-2-personas",
+  "title": "Una identidad, muchas formas",
+  "columnas": 2,
+  "centro": "Cuatro personas judías.",
+  "centroSub": "Tocá cada retrato para conocer a cada una.",
+  "lead": "El judaísmo se manifiesta en religión, historia, lenguas, costumbres, memorias, arte y vida comunitaria. Cada persona lo vive a su manera.",
+  "ui": {
+    "start": "Conocer a las personas",
+    "hint": "Girá el marcador o tocá un retrato",
+    "imagePending": "Retrato pendiente",
+    "rights": "La apariencia no permite conocer la lengua, las creencias, las costumbres, la profesión o las ideas de una persona. No existe una única manera de ser judío."
+  },
+  "personas": [
+    {
+      "id": "clara",
+      "nombre": "Clara",
+      "estado": "20 años",
+      "imagen": "images/quienes/mesa/clara.jpg",
+      "items": [
+        "Vive en Buenos Aires.",
+        "Estudia música.",
+        "Se considera judía secular.",
+        "Celebra algunas festividades con su familia."
+      ]
+    },
+    {
+      "id": "isaac",
+      "nombre": "Isaac",
+      "estado": "38 años",
+      "imagen": "images/quienes/mesa/isaac.jpg",
+      "items": [
+        "Su familia tiene raíces en Marruecos.",
+        "Trabaja como médico.",
+        "Conserva recetas y canciones familiares.",
+        "Participa en actividades culturales de su comunidad."
+      ]
+    },
+    {
+      "id": "lea",
+      "nombre": "Lea",
+      "estado": "67 años",
+      "imagen": "images/quienes/mesa/lea.jpg",
+      "items": [
+        "Nació en Polonia.",
+        "Habla ídish y español.",
+        "Participa en proyectos sociales.",
+        "Transmite a sus nietos historias de su infancia."
+      ]
+    },
+    {
+      "id": "moshe",
+      "nombre": "Moshé",
+      "estado": "31 años",
+      "imagen": "images/quienes/mesa/moshe.jpg",
+      "items": [
+        "Es docente.",
+        "Participa de una comunidad ortodoxa.",
+        "Estudia textos religiosos.",
+        "Realiza tareas solidarias en su barrio."
+      ]
+    }
+  ]
+}
