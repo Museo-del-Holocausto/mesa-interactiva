@@ -359,11 +359,12 @@ export class Mitos {
       figura.hidden = false;
       figura.dataset.pendiente = 'false';
       img.hidden = true;
-      figura.querySelector('.mit__ampliar').hidden = !src || !this.#data.visor;
+      // En las fichas de cita no hay «Ampliar»: la foto sola, sin la cita, no explica nada.
+      figura.querySelector('.mit__ampliar').hidden = true;
       figura.querySelector('.mit__fondo').style.backgroundImage = 'none';
       cita.dataset.n = String(citas.length);
       cita.dataset.foto = String(Boolean(src));
-      // Con foto: la imagen arriba, como en una ficha; «Ampliar» la abre en el visor.
+      // Con foto: la imagen arriba, como en una ficha.
       const fotoCita = src ? `<div class="mit__citafoto" style="background-image:url('${fotoDe(src)}')"></div>` : '';
       if (src) img.src = fotoDe(src);
       cita.style.setProperty('--c', `var(--${m.cat})`);
