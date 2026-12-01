@@ -170,3 +170,6 @@ Devoluciones de Bruno (11/11, 20/11 y 25/11) y de Fede (20/11). Los pedidos de F
 - A confirmar derechos: el mapa de la Guerra de los Seis Días es de BBC Mundo; las fotos de Khaled Meshaal (2006) y del 7 de octubre son de prensa, sin crédito conocido.
 - Guerra de Iom Kipur: la foto que pegó Bruno es de Getty Images y trae el epígrafe de la BBC impreso encima. No se usó; queda «Imagen pendiente». Alternativa libre: «The Bloody Valley of Tears Battle», del archivo de las Fuerzas de Defensa de Israel en Wikimedia Commons (CC BY-SA 2.0).
 - Punto 2 (antisionismo): Bruno pegó una ilustración editorial del medio The Objective, con su marca. No se usó: es una obra con derechos y la parte de definiciones no lleva imágenes.
+
+**34. Mapas de 1947 y 1967 con la estética de la mesa**
+- Los mapas que pegó Bruno (uno de BBC Mundo con su marca) no iban con la mesa. Se reemplazaron por mapas con licencia libre de Wikimedia Commons (partición de 1947, sobre un original de la CIA de dominio público; territorios de 1967, CC BY-SA), recoloreados con la paleta y la tipografía de la mesa. Las fronteras son las del original. El crédito figura en el epígrafe.
