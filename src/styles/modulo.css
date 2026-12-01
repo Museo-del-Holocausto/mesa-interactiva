@@ -6472,3 +6472,12 @@
   transition: opacity 0.35s;
 }
 .esc__criterios[data-alguno='false'] .esc__ninguno { opacity: 1; }
+
+/* Eje 7: ejemplo con imagen al costado de la explicación. */
+.dec__explain[data-foto='true'] { display: grid; grid-template-columns: minmax(0, 1fr) 520px; gap: 48px; align-items: start; }
+.dec__foto { margin: 0; }
+.dec__foto[hidden] { display: none; }
+.dec__fotomarco { width: 520px; height: 390px; background: var(--ink-700); overflow: hidden; }
+.dec__fotomarco img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.dec__foto[data-ajuste='contener'] .dec__fotomarco img { object-fit: contain; }
+.dec__foto figcaption { margin-top: 12px; font-size: 17px; font-weight: 300; line-height: 1.4; color: var(--ink-400); }

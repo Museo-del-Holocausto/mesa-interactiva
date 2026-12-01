@@ -1,6 +1,6 @@
 {
   "id": "eje-7-casos",
-  "title": "Siete casos reales",
+  "title": "Nueve casos reales",
   "ui": {
     "hint": "Deslizá el marcador para recorrer",
     "reveal": "Seguir",
@@ -8,7 +8,10 @@
     "of": "de",
     "pending": "Este caso todavía no tiene texto.",
     "imagePending": "Imagen pendiente",
-    "creditPending": "Fuente y crédito a definir"
+    "creditPending": "Fuente y crédito a definir",
+    "expand": "Ampliar",
+    "close": "Cerrar",
+    "puntosHint": ""
   },
   "categorias": {
     "neg": "Negacionismo",
@@ -59,11 +62,12 @@
       "frase": "«El Instituto de Revisión Histórica»",
       "origen": "El Institute for Historical Review fue creado en California en 1978. Publicó materiales y organizó encuentros que negaban el Holocausto, utilizando nombres, revistas, notas al pie y congresos con apariencia académica. Entre sus colaboradores se encontraban Arthur Butz, Robert Faurisson, Ernst Zündel y David Irving.",
       "construccion": "«Como una publicación tiene notas al pie y se denomina revisión histórica, sus conclusiones son científicas.»",
-      "clave": "La apariencia académica no garantiza la calidad de una investigación. Es necesario verificar cómo se seleccionan las fuentes, si los documentos son auténticos, si se considera la totalidad de la evidencia y si las conclusiones pueden ser revisadas.",
+      "clave": "La apariencia académica no garantiza la calidad de una investigación. Es necesario verificar cómo se seleccionan las fuentes, si los documentos son auténticos, si se considera la totalidad de la evidencia y si las conclusiones pueden ser revisadas. Revisar la historia a partir de nuevas fuentes es parte del trabajo de los historiadores; el negacionismo se llama a sí mismo «revisionismo» para aparentar esa legitimidad.",
       "eje": "1978",
       "imagen": {
         "src": "images/negacionismo/mesa/casos/1978-journal-historical-review.jpg",
-        "epigrafe": "Números de The Journal of Historical Review, la revista del instituto."
+        "epigrafe": "Números de The Journal of Historical Review, la revista del instituto.",
+        "ajuste": "contener"
       }
     },
     {
@@ -95,6 +99,26 @@
       }
     },
     {
+      "y": 2014,
+      "era": "Budapest, 2014",
+      "cat": "dis",
+      "frase": "«El monumento a la ocupación alemana»",
+      "origen": "En julio de 2014, el gobierno húngaro levantó durante la noche, y sin ceremonia oficial, un monumento «a todas las víctimas» de la ocupación alemana de 1944 en la plaza de la Libertad de Budapest. Muestra a Hungría como un arcángel atacado por un águila que representa a Alemania. Organizaciones judías e historiadores lo criticaron, y frente a él vecinos armaron un memorial con fotos y objetos de las víctimas.",
+      "construccion": "«Hungría fue solamente una víctima de la Alemania nazi.»",
+      "clave": "El monumento borra la alianza previa de Hungría con la Alemania nazi y la participación de las autoridades húngaras en la deportación de unos 437.000 judíos en 1944. Presentar al país solo como víctima exculpa la colaboración local: es una de las formas de distorsión que usan algunos nacionalismos europeos.",
+      "eje": "2014"
+    },
+    {
+      "y": 2018,
+      "era": "Polonia, 2018",
+      "cat": "dis",
+      "frase": "«La ley polaca sobre el Holocausto»",
+      "origen": "En enero de 2018, el Parlamento polaco aprobó una reforma que castigaba con multas o hasta tres años de prisión atribuir a la nación o al Estado polaco responsabilidad en los crímenes nazis. Historiadores, museos del Holocausto y organismos de derechos humanos advirtieron que podía usarse para silenciar la investigación sobre la colaboración local. En junio de 2018, tras la presión internacional, se eliminaron las penas de prisión, aunque se mantuvo la posibilidad de demandas civiles.",
+      "construccion": "«Hablar de colaboradores locales es atacar el honor de la nación.»",
+      "clave": "La expresión «campos de exterminio polacos» es falsa: los campos fueron creados y operados por la Alemania nazi en la Polonia ocupada. Pero eso no borra que hubo colaboradores locales, del mismo modo que hubo polacos que arriesgaron su vida para salvar judíos. Impedir que se investigue la colaboración convierte la memoria en un relato oficial.",
+      "eje": "2018"
+    },
+    {
       "y": 2021,
       "era": "Pandemia, 2020–2021",
       "cat": "ban",
@@ -115,7 +139,7 @@
       "frase": "«Esto es Auschwitz»",
       "origen": "En el debate público se utilizan con frecuencia expresiones como «esto es Auschwitz», «vivimos en un campo de concentración» o «este político es Hitler» para describir gobiernos, restricciones, conflictos laborales o desacuerdos cotidianos.",
       "construccion": "«No me permiten entrar a un lugar, así que esto es igual a Auschwitz.»",
-      "clave": "Auschwitz fue un complejo de concentración y exterminio en el que los nazis sometieron a seres humanos a trabajos forzados, hambre, tortura y asesinato masivo. No toda comparación histórica es ilegítima: una comparación seria explica semejanzas, diferencias, escalas, contextos y límites. La banalización utiliza la referencia solamente para producir impacto.",
+      "clave": "Auschwitz fue un complejo de concentración y exterminio en el que los nazis sometieron a seres humanos a trabajos forzados, hambre, tortura y asesinato masivo. No toda comparación histórica es ilegítima: una comparación seria explica semejanzas, diferencias, escalas, contextos y límites. La banalización utiliza la referencia solamente para producir impacto. Es una consecuencia no deseada de que el Holocausto se haya convertido en el paradigma del mal: su nombre termina usado como sinónimo de cualquier injusticia.",
       "eje": "Hoy",
       "imagen": {
         "src": "images/negacionismo/mesa/casos/2022-auschwitz-gaza.jpg",
@@ -126,7 +150,7 @@
       "y": 2023,
       "era": "Fiestas y publicidad",
       "cat": "ban",
-      "frase": "«Símbolos nazis como entretenimiento»",
+      "frase": "«Símbolos nazis como entretenimiento o propaganda»",
       "origen": "Una fiesta, un comercio o una campaña publicitaria utiliza uniformes nazis, esvásticas o imágenes de campos de concentración para llamar la atención, producir humor o generar una estética «provocadora».",
       "construccion": "«Es solamente una estética fuerte; no tiene relación con la historia.»",
       "clave": "Los símbolos no están vacíos de significado. La esvástica nazi representa un régimen basado en la persecución racial, la guerra, la dictadura y el asesinato masivo. Convertirla en decoración o entretenimiento puede normalizarla y debilitar la conciencia sobre aquello que representa.",
@@ -141,5 +165,7 @@
     "label": "Idea central",
     "text": "La investigación histórica discute interpretaciones. El negacionismo manipula las fuentes para sostener una conclusión previa.",
     "sub": "¿Qué diferencia existe entre equivocarse al interpretar un documento y modificar repetidamente documentos que contradicen una conclusión?"
-  }
+  },
+  "fotoLayout": "lado",
+  "visor": true
 }

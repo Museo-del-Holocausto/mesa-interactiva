@@ -1,17 +1,17 @@
 {
   "id": "eje-7",
   "title": "Negacionismo y distorsión",
-  "lead": "Negar, distorsionar y banalizar no son lo mismo. Las tres dañan la memoria del Holocausto, pero de maneras distintas.",
+  "lead": "El Holocausto fue la persecución y el asesinato sistemáticos de seis millones de judíos por parte de la Alemania nazi y sus aliados y colaboradores, entre 1933 y 1945. Con el tiempo se convirtió en el paradigma del mal extremo. Negar, distorsionar y banalizar no son lo mismo: las tres dañan su memoria, pero de maneras distintas.",
   "categories": [
     {
       "k": "negacion",
       "label": "Negación",
-      "def": "Rechaza que el Holocausto haya ocurrido o niega su magnitud, contra documentos, testimonios, fotografías y restos materiales."
+      "def": "Rechaza que el Holocausto haya ocurrido o niega su magnitud, contra documentos, testimonios, fotografías y restos materiales que lo evidencian. El Holocausto es el genocidio más documentado de la historia. Busca relegitimar el nazismo o su ideología, y recomponer el prejuicio sobre la mentira de los judíos."
     },
     {
       "k": "distorsion",
       "label": "Distorsión",
-      "def": "No lo niega: lo modifica. Minimiza las cifras, relativiza la responsabilidad nazi o culpa a los propios perseguidos."
+      "def": "Minimiza las cifras, relativiza la responsabilidad nazi o culpa a los propios perseguidos. También la usan nacionalismos europeos para ocultar o exculpar la colaboración local con la Alemania nazi."
     },
     {
       "k": "banalizacion",
@@ -37,32 +37,41 @@
       "id": "c1",
       "correcta": "negacion",
       "afirmacion": "El Holocausto fue una invención.",
-      "devolucion": "Esto no es una opinión histórica: es negacionismo. Rechaza deliberadamente documentos, testimonios, archivos, fotografías, órdenes, registros y restos materiales."
+      "devolucion": "Esto no es una opinión histórica: es negacionismo. Rechaza deliberadamente documentos, testimonios, archivos, fotografías, órdenes, registros y restos materiales.",
+      "caso": "El 14 de diciembre de 2005, el presidente de Irán, Mahmud Ahmadineyad, calificó el Holocausto de «mito inventado por Occidente» (El País)."
     },
     {
       "id": "c2",
       "correcta": "banalizacion",
       "afirmacion": "Un videojuego usa símbolos nazis como decoración estética.",
-      "devolucion": "Convertir símbolos nazis en entretenimiento puede vaciarlos de su significado histórico. El problema aumenta si se los usa para provocar, celebrar o atraer adhesión.",
-      "caso": "Una fiesta, un comercio o una campaña publicitaria usa uniformes nazis, esvásticas o imágenes de campos de concentración para llamar la atención, producir humor o generar una estética “provocadora”.",
-      "nota": "Los símbolos no están vacíos de significado. La esvástica nazi representa un régimen basado en la persecución racial, la guerra, la dictadura y el asesinato masivo."
+      "devolucion": "Convertir símbolos nazis en entretenimiento los vacía de su significado histórico. El problema aumenta si se los usa para provocar, celebrar o atraer adhesión a ideas totalitarias.",
+      "caso": "En febrero de 2022 se denunció que usuarios de Roblox habían creado escenarios que recreaban campos de concentración nazis, incluyendo uniformes militares, torres de vigilancia y cámaras de gas virtuales. La plataforma eliminó estos contenidos.",
+      "imagen": {
+        "src": "images/negacionismo/mesa/afirmaciones/c2-roblox.jpg",
+        "epigrafe": "Escenario creado por usuarios de Roblox que recreaba un campo de concentración, 2022."
+      }
     },
     {
       "id": "c3",
       "correcta": "distorsion",
-      "afirmacion": "Los nazis no fueron tan responsables; la guerra fue una tragedia de todos por igual.",
-      "devolucion": "Esto desplaza la responsabilidad histórica. La distorsión no siempre niega que el Holocausto ocurrió, pero lo minimiza, lo relativiza o exculpa a los perpetradores."
+      "afirmacion": "Los nazis no fueron tan responsables; la guerra fue una tragedia para todos por igual.",
+      "devolucion": "Esto desplaza la responsabilidad histórica. La distorsión no siempre niega que el Holocausto ocurrió, pero lo minimiza, lo relativiza o exculpa a los perpetradores.",
+      "caso": "El 2 de junio de 2018, Alexander Gauland, líder del partido alemán AfD, dijo: «Hitler y los nazis son apenas una cagada de pájaro en más de mil años de exitosa historia alemana».",
+      "imagen": {
+        "src": "images/negacionismo/mesa/afirmaciones/c3-gauland.jpg",
+        "ajuste": "contener",
+        "epigrafe": "Publicación del noticiero alemán Tagesschau con las declaraciones de Gauland, 2 de junio de 2018."
+      }
     },
     {
       "id": "c4",
       "correcta": "negacion",
-      "afirmacion": "Las cifras de víctimas fueron inventadas por los Aliados.",
+      "afirmacion": "Las cifras de víctimas judías del Holocausto fueron inventadas por los Aliados.",
       "devolucion": "Negar o manipular deliberadamente las cifras forma parte del repertorio negacionista. La investigación histórica trabaja con fuentes; el negacionismo selecciona o falsifica datos para sostener una conclusión previa."
     },
     {
       "id": "c5",
-      "correcta": "distorsion",
-      "matiz": "Distorsión antisemita, que puede conducir al negacionismo",
+      "correcta": "negacion",
       "afirmacion": "Los judíos exageran el Holocausto para obtener beneficios.",
       "devolucion": "Esta afirmación transforma la memoria de las víctimas en una conspiración. Acusa colectivamente a los judíos de manipular la historia, y por eso es una forma de antisemitismo contemporáneo.",
       "caso": "El Museo Conmemorativo del Holocausto de Estados Unidos identifica esta acusación como parte del discurso negacionista. Sostiene que los judíos inventaron o exageraron el Holocausto para conseguir indemnizaciones, justificar la creación del Estado de Israel o adquirir influencia política."
@@ -70,7 +79,7 @@
     {
       "id": "c6",
       "correcta": "banalizacion",
-      "afirmacion": "No me permiten entrar a un lugar, así que esto es igual a Auschwitz.",
+      "afirmacion": "En la escuela no me dan libertad: esto es igual a Auschwitz.",
       "devolucion": "Auschwitz fue un complejo de concentración y exterminio en el que los nazis sometieron a seres humanos a trabajos forzados, hambre, tortura y asesinato masivo. Usarlo como sinónimo de cualquier incomodidad o injusticia despoja al lugar de su especificidad histórica.",
       "caso": "En el debate público se usan con frecuencia expresiones como “esto es Auschwitz”, “vivimos en un campo de concentración” o “este político es Hitler” para describir gobiernos, restricciones, conflictos laborales o desacuerdos cotidianos.",
       "nota": "No toda comparación histórica es ilegítima. Una comparación seria explica semejanzas, diferencias, escalas, contextos y límites. La banalización usa la referencia solamente para producir impacto."
@@ -92,7 +101,7 @@
       "id": "c9",
       "correcta": "distorsion",
       "matiz": "Distorsión y culpabilización de las víctimas",
-      "afirmacion": "Los campos de concentración fueron terribles, pero los nazis solo reaccionaron ante una amenaza judía.",
+      "afirmacion": "Los campos de concentración fueron horribles, pero fueron consecuencia de la amenaza judía contra Alemania.",
       "devolucion": "Esta afirmación reconoce parcialmente los crímenes, pero intenta justificarlos y trasladar la responsabilidad a las víctimas. Culpar a los judíos por su propia persecución distorsiona la historia y reproduce una idea antisemita."
     }
   ],

@@ -181,3 +181,29 @@ Devoluciones de Bruno (11/11, 20/11 y 25/11) y de Fede (20/11). Los pedidos de F
 **36. Escala: los criterios se encienden según la frase**
 - Pedido de Bruno: que los criterios «sean más visibles». Además, ahora se iluminan los que cumple cada frase a medida que se recorre la escala; si no cumple ninguno, aparece «Esta frase no cumple ninguno de estos criterios».
 - Relación frase–criterios (nuestra, a validar por Bruno): frases 1 a 3, ninguno. «Los israelíes son todos racistas»: conducta colectiva esencial. «Los judíos del mundo son responsables de Gaza»: sustituye «Israel» por «los judíos» y conducta colectiva. «Los judíos controlan a los gobiernos…»: sustituye y conspiración. «Hay que atacar una sinagoga…»: sustituye y hostilidad o violencia.
+
+## Eje 7 — Negación, distorsión y banalización
+
+Devoluciones de Bruno (11/11 y 1/12). Lo pedido por Fede en la ronda 1 (sacar el caso de la actriz, orden cronológico) ya estaba aplicado.
+
+**37. Textos que Bruno pidió por comentario y redactamos nosotros (a validar)**
+- Definición del Holocausto al comienzo: «El Holocausto fue la persecución y el asesinato sistemáticos de seis millones de judíos por parte de la Alemania nazi y sus aliados y colaboradores, entre 1933 y 1945. Con el tiempo se convirtió en el paradigma del mal extremo.» («El genocidio más documentado de la historia» ya figura en la definición de negación que sumó Bruno; no se repite.)
+- Afirmación 2: «…atraer adhesión a ideas totalitarias».
+- Afirmación 6: «En la escuela no me dan libertad: esto es igual a Auschwitz.»
+- Instituto de Revisión Histórica: aclaración sobre «revisionismo».
+- «Esto es Auschwitz»: la banalización como consecuencia no deseada de que el Holocausto sea el paradigma del mal.
+- Afirmación 1: el ejemplo de Ahmadineyad (2005) va como texto, no como captura del diario.
+
+**38. Afirmación 5 pasa a «Negación»**
+- Pedido de Bruno. Tenía la aclaración «Distorsión antisemita, que puede conducir al negacionismo», que ya no corresponde; se quitó.
+
+**39. Dos casos nuevos de distorsión (redactados por nosotros, a validar)**
+- Pedido: Bruno, «sumar distorsión y equilibrar». Quedan nueve casos: tres de cada tipo.
+- Hungría, 2014: el monumento a las víctimas de la ocupación alemana en Budapest, que presenta al país solo como víctima y borra la participación húngara en la deportación de unos 437.000 judíos.
+- Polonia, 2018: la reforma que penalizaba atribuir a la nación polaca responsabilidad en los crímenes nazis; en junio de 2018 se eliminaron las penas de prisión.
+- Ambos ilustran lo que Bruno sumó a la definición de distorsión: nacionalismos que ocultan la colaboración local. Sin imagen por ahora.
+
+**40. Imágenes**
+- Roblox (afirmación 2) y la publicación de Tagesschau sobre Gauland (afirmación 3): se muestran al costado de la explicación.
+- No se usaron: la ilustración de la portada del documento (generada con IA) y la miniatura de YouTube del juicio Irving-Lipstadt (tiene texto encima). Bruno pidió una foto de Lipstadt: falta conseguir una con licencia libre.
+- Caso «Símbolos nazis… o propaganda»: los afiches «La GestaPRO» aluden a un partido político argentino. Es un buen ejemplo de banalización, pero en una mesa de museo puede leerse como toma de posición partidaria; a decidir por el museo.

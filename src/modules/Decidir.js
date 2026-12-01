@@ -1,5 +1,6 @@
 import gsap from 'gsap';
 import { MOTION } from '@/config/motion.js';
+import { fotoDe } from '@/config/fotos.js';
 
 /**
  * Decidir: clasificar afirmaciones en categorias.
@@ -91,11 +92,14 @@ export class Decidir {
           <p class="dec__matiz" data-slot="matiz"></p>
         </div>
         <div class="dec__explain">
-          <p class="dec__k">${t.context}</p>
-          <p class="dec__case" data-slot="caso"></p>
-          <p class="dec__k dec__k--why">${t.why}</p>
-          <p class="dec__why" data-slot="devolucion"></p>
-          <p class="dec__note" data-slot="nota"></p>
+          <div class="dec__textos">
+            <p class="dec__k" data-slot="k-caso">${t.context}</p>
+            <p class="dec__case" data-slot="caso"></p>
+            <p class="dec__k dec__k--why">${t.why}</p>
+            <p class="dec__why" data-slot="devolucion"></p>
+            <p class="dec__note" data-slot="nota"></p>
+          </div>
+          <figure class="dec__foto" hidden><div class="dec__fotomarco"><img alt="" /></div><figcaption data-slot="epigrafe"></figcaption></figure>
         </div>
         <button class="dec__btn dec__btn--go dec__next" data-act="next"></button>
       </section>
@@ -208,7 +212,19 @@ export class Decidir {
 
     this.el.querySelector('.dec__verdict').dataset.right = String(right);
 
-    this.#set('caso', this.case.caso);
+    this.#set('caso', this.case.caso ?? '');
+    this.el.querySelector('[data-slot="k-caso"]').hidden = !this.case.caso;
+
+    // Ejemplo con imagen: va al costado de la explicación.
+    const fig = this.el.querySelector('.dec__foto');
+    const im = this.case.imagen;
+    fig.hidden = !im?.src;
+    this.el.querySelector('.dec__explain').dataset.foto = String(Boolean(im?.src));
+    if (im?.src) {
+      fig.dataset.ajuste = im.ajuste === 'contener' ? 'contener' : 'cubrir';
+      fig.querySelector('img').src = fotoDe(im.src);
+      this.#set('epigrafe', im.epigrafe ?? '');
+    }
     this.#set('devolucion', this.case.devolucion);
     this.#set('nota', this.case.nota ? `${t.note}: ${this.case.nota}` : '');
 
