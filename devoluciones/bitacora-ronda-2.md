@@ -177,3 +177,7 @@ Devoluciones de Bruno (11/11, 20/11 y 25/11) y de Fede (20/11). Los pedidos de F
 **35. Recuadro único para las imágenes (Ejes 3 a 6) e Iom Kipur**
 - Todas las imágenes al costado del texto ocupan ahora el mismo recuadro 4:3, con «Ampliar» siempre en la misma esquina. Las fotos llenan el recuadro; documentos, mapas y grabados entran completos sobre fondo oscuro.
 - Iom Kipur: foto de la batalla del Valle de las Lágrimas (Fuerzas de Defensa de Israel, CC BY-SA 2.0).
+
+**36. Escala: los criterios se encienden según la frase**
+- Pedido de Bruno: que los criterios «sean más visibles». Además, ahora se iluminan los que cumple cada frase a medida que se recorre la escala; si no cumple ninguno, aparece «Esta frase no cumple ninguno de estos criterios».
+- Relación frase–criterios (nuestra, a validar por Bruno): frases 1 a 3, ninguno. «Los israelíes son todos racistas»: conducta colectiva esencial. «Los judíos del mundo son responsables de Gaza»: sustituye «Israel» por «los judíos» y conducta colectiva. «Los judíos controlan a los gobiernos…»: sustituye y conspiración. «Hay que atacar una sinagoga…»: sustituye y hostilidad o violencia.

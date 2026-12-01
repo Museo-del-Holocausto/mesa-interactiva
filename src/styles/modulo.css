@@ -6457,3 +6457,18 @@
 }
 .mit[data-foto-layout='lado'] .mit__figura[data-ajuste='contener'] .mit__foto img { object-fit: contain; }
 .mit[data-foto-layout='lado'] .mit__figura:not([data-cita='true']) figcaption { display: block; }
+
+/* Los criterios se encienden según la frase (idea de Make). */
+.esc__criterios li { transition: opacity 0.35s, color 0.35s, border-color 0.35s; opacity: 0.32; border-left-color: var(--ink-600); color: var(--ink-300); }
+.esc__criterios li[data-on='true'] { opacity: 1; border-left-color: var(--lim); color: var(--ink-100); }
+.esc__ninguno {
+  margin-top: 14px;
+  font-family: var(--font-label);
+  font-size: 16px;
+  letter-spacing: calc(0.16em * var(--label-track));
+  text-transform: uppercase;
+  color: var(--ink-400);
+  opacity: 0;
+  transition: opacity 0.35s;
+}
+.esc__criterios[data-alguno='false'] .esc__ninguno { opacity: 1; }

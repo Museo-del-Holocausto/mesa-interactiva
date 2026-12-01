@@ -77,7 +77,8 @@ export class Escala {
 
       <div class="esc__criterios">
         <p class="esc__k">${this.#data.criterios.label}</p>
-        <ul>${this.#data.criterios.items.map((x) => `<li>${x}</li>`).join('')}</ul>
+        <ul>${this.#data.criterios.items.map((x, i) => `<li data-c="${i}">${x}</li>`).join('')}</ul>
+        <p class="esc__ninguno" data-slot="ninguno">${this.#data.criterios.ninguno ?? ''}</p>
       </div>
 
       <p class="esc__hint">${t.hint}</p>`;
@@ -109,6 +110,19 @@ export class Escala {
 
     for (const li of this.el.querySelectorAll('.esc__paradas li')) {
       li.dataset.on = String(Number(li.dataset.index) === index);
+    }
+
+    // Los criterios que cumple la frase actual se encienden; el resto se apaga.
+    const activos = f.criterios ?? [];
+    const crit = this.el.querySelector('.esc__criterios');
+    crit.dataset.alguno = String(activos.length > 0);
+    for (const li of crit.querySelectorAll('li[data-c]')) {
+      const on = activos.includes(Number(li.dataset.c));
+      if (li.dataset.on === String(on)) continue;
+      li.dataset.on = String(on);
+      if (on && !immediate) {
+        gsap.fromTo(li, { x: -8 }, { x: 0, duration: MOTION.dur.paso, ease: MOTION.ease.sale, overwrite: true });
+      }
     }
 
     if (!immediate) {
