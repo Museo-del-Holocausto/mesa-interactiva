@@ -30,3 +30,16 @@ Casos en los que aplicar el texto literal de las sugerencias (Docs, 23/10 al 1/1
 **5. Dos fichas más, propuestas por nosotros (a validar por Bruno)**
 - Motivo: con cuatro personas el módulo quedaba corto y con poca diversidad de orígenes.
 - Qué se hizo: se sumaron Tamar (45 años, de familia de origen etíope) y Martín (52 años, se convirtió al judaísmo de adulto), con el mismo formato de las fichas de Bruno. Texto y retratos son nuestros: Bruno tiene que validarlos o descartarlos.
+
+**6. «¿Cómo podemos definir al judaísmo?»: el círculo «Un pueblo» desaparece**
+- Pedido: Bruno (23/10) llevó el texto de los tres mil años de historia a la entrada de la pantalla (en lugar de «Ser judío no significa pertenecer únicamente a una religión») y borró el círculo «Un pueblo» completo.
+- Qué se hizo: la pantalla queda con tres círculos (religión, cultura, identidad).
+
+**7. Rótulos de los círculos**
+- Pedido: Fede (16/9) pidió cambiar los subtítulos de los círculos por la definición práctica de cada aspecto; Bruno (23/10) los borró. En el de religión borró también el nombre («Una religión · Para algunos»).
+- Problema: un círculo sin nombre no se puede identificar ni tocar.
+- Qué se hizo: los tres círculos quedan solo con su nombre («Una religión», «Una cultura», «Una identidad»), sin subtítulo.
+
+**8. «Lo que creemos y lo que es»: seis preguntas**
+- Pedido: Bruno (23/10) sacó la estimación de los judíos de Israel con origen en países árabes.
+- Qué se hizo: se quitó; la entrada y el menú dicen ahora «Seis preguntas» (antes «Siete»).

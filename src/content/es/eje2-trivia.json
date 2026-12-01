@@ -49,19 +49,19 @@
       "mensaje": "Son unos 16 millones de personas sobre 8.280 millones."
     },
     {
-      "enunciado": "¿Cuál es la comunidad judía más grande del mundo?",
+      "enunciado": "¿Qué país tiene la comunidad judía más grande del mundo?",
       "opciones": [
         {
           "k": "a",
-          "label": "La de Israel."
+          "label": "Israel."
         },
         {
           "k": "b",
-          "label": "La de Estados Unidos."
+          "label": "Estados Unidos."
         },
         {
           "k": "c",
-          "label": "La de la Argentina."
+          "label": "Argentina."
         }
       ],
       "correcta": "a",

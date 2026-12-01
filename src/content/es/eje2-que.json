@@ -1,7 +1,7 @@
 {
   "id": "eje-2-que",
-  "title": "¿Cómo podemos definir el judaísmo?",
-  "lead": "Ser judío no significa pertenecer únicamente a una religión.",
+  "title": "¿Cómo podemos definir al judaísmo?",
+  "lead": "El pueblo judío tiene más de tres mil años de historia, atravesada por migraciones, expulsiones, reconstrucciones y encuentros con otras culturas.",
   "intro": "Apoyá el marcador sobre cada círculo para leer qué incluye.",
   "ui": {
     "rest": "Apoyá el marcador sobre uno de los círculos · También podés tocarlos",
@@ -13,7 +13,7 @@
       "id": "religion",
       "icono": "book-open",
       "rot": "Una religión",
-      "sub": "Fe y prácticas",
+      "sub": "",
       "items": [
         {
           "titulo": "Una religión, para quienes la practican",
@@ -22,25 +22,13 @@
       ]
     },
     {
-      "id": "pueblo",
-      "icono": "hourglass",
-      "rot": "Un pueblo",
-      "sub": "Tres mil años de historia",
-      "items": [
-        {
-          "titulo": "Un pueblo con historia propia",
-          "texto": "El judaísmo es la identidad de un pueblo con una historia de más de tres mil años, atravesada por migraciones, expulsiones, reconstrucciones y encuentros con otras culturas."
-        }
-      ]
-    },
-    {
       "id": "cultura",
       "icono": "music",
       "rot": "Una cultura",
-      "sub": "Lenguas, comidas, música",
+      "sub": "",
       "items": [
         {
-          "titulo": "Lenguas, costumbres, comida, música",
+          "titulo": "Lenguas, costumbres, comida, música y más",
           "texto": "El judaísmo incluye lenguas propias, celebraciones, recetas, canciones, literatura y formas de reunirse que cambian según el lugar y la familia."
         }
       ]
@@ -49,11 +37,11 @@
       "id": "memoria",
       "icono": "house",
       "rot": "Una identidad",
-      "sub": "Se transmite en familia",
+      "sub": "",
       "items": [
         {
           "titulo": "Una memoria que se transmite",
-          "texto": "Historias familiares, lugares de origen, la diáspora. Buena parte de esa memoria se cuenta de una generación a la siguiente."
+          "texto": "Historias familiares, lugares de origen y una diáspora. Buena parte de esa memoria se cuenta de una generación a la siguiente."
         }
       ]
     }
