@@ -43,3 +43,26 @@ Casos en los que aplicar el texto literal de las sugerencias (Docs, 23/10 al 1/1
 **8. «Lo que creemos y lo que es»: seis preguntas**
 - Pedido: Bruno (23/10) sacó la estimación de los judíos de Israel con origen en países árabes.
 - Qué se hizo: se quitó; la entrada y el menú dicen ahora «Seis preguntas» (antes «Siete»).
+
+## Eje 3 — Mitos, estereotipos y acusaciones
+
+**9. Bajada del eje: Fede y Bruno no coinciden**
+- Pedido: Fede (25/9, comentario sin resolver) propuso «Estas imágenes se transformaron en acusaciones que cambiaron de forma…». Bruno (23/10), en su sugerencia, dejó «Estas imágenes cambiaron de forma…».
+- Qué se hizo: se aplicó la versión de Bruno.
+
+**10. Libelo de sangre: se pierde «persiste hasta hoy»**
+- Pedido: Fede (25/9) pidió agregar que es el primer caso y que sigue hasta hoy. Bruno (23/10) resolvió el comentario agregando solo «Apareció por primera vez en 1144, Norwich».
+- Qué se hizo: se aplicó el texto de Bruno; la mención de que persiste hasta hoy (que habíamos sumado en la ronda 1) ya no está.
+
+**11. Deicidio: Nostra Aetate sin nombre**
+- Pedido: Fede (16/9) pidió sumar Nostra Aetate. Bruno (23/10) reescribió el texto: «La Iglesia Católica, en el siglo XX, señaló…», sin nombrar el documento ni el año.
+- Qué se hizo: se aplicó el texto de Bruno; ya no figura «Nostra Aetate, 1965».
+
+**12. El mito de la «raza»: la segunda parte no habla de raza**
+- Pedido: Fede (16/9) observó «modificar, no habla de razas». Bruno (23/10) agregó el párrafo sobre el darwinismo social en el origen, pero dejó «Cómo se construyó el prejuicio» e «Idea clave» del texto anterior, que hablan de las acusaciones contradictorias (capitalistas y comunistas), no de raza.
+- Qué se hizo: se aplicó literal. Además, al pasar a «Fines del siglo XIX», el mito se movió antes de «Los protocolos» (1903) para respetar el orden cronológico de la línea de tiempo.
+
+**13. Trivia, pregunta 6: la aclaración ya no corresponde**
+- Pedido: Bruno (23/10) recuperó la pregunta 6 (que habíamos sacado a pedido de Fede) y cambió la opción «Compartirlo para mostrar lo absurdo que es» por «Compartirlo y hacerlo circular».
+- Problema: la aclaración sigue diciendo «Compartir un mito para burlarse de él lo hace circular igual», que hablaba de la opción vieja.
+- Qué se hizo: nueva aclaración, redactada por nosotros: «Hacerlo circular, aunque sea para comentarlo, lo mantiene vivo.»

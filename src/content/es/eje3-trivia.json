@@ -30,30 +30,11 @@
       "mensaje": "No tienen base real, y aun así justificaron discriminación, expulsiones y violencia."
     },
     {
-      "enunciado": "Los mitos se vuelven peligrosos cuando:",
-      "opciones": [
-        {
-          "k": "a",
-          "label": "Quedan escritos en libros antiguos."
-        },
-        {
-          "k": "b",
-          "label": "Circulan como explicación de una crisis y habilitan actuar contra un grupo."
-        },
-        {
-          "k": "c",
-          "label": "Se los estudia para entender el pasado."
-        }
-      ],
-      "correcta": "b",
-      "mensaje": "El mito se vuelve peligroso cuando una sociedad lo usa para explicar una crisis y actuar contra un grupo."
-    },
-    {
       "enunciado": "El mito «los judíos controlan el dinero», ¿qué hecho deforma?",
       "opciones": [
         {
           "k": "a",
-          "label": "Que los judíos manejaban la economía de los reinos europeos."
+          "label": "Que los judíos eran libres de ejercer todas las profesiones."
         },
         {
           "k": "b",
@@ -61,7 +42,7 @@
         },
         {
           "k": "c",
-          "label": "Que eran los únicos autorizados a cobrar impuestos."
+          "label": "Que los judíos eran ricos."
         }
       ],
       "correcta": "b",
@@ -96,15 +77,35 @@
         },
         {
           "k": "b",
-          "label": "Repetirla solo si suena razonable."
+          "label": "Creerla sin dudar."
         },
         {
           "k": "c",
-          "label": "Aceptarla si la dice alguien conocido."
+          "label": "Reafirmar tus propios prejuicios."
         }
       ],
       "correcta": "a",
       "mensaje": "Una afirmación sobre millones de personas casi nunca resiste la pregunta de dónde salió."
+    },
+    {
+      "enunciado": "¿Cuál es una forma actual de frenar la circulación de un mito?",
+      "opciones": [
+        {
+          "k": "a",
+          "label": "Compartirlo y hacerlo circular."
+        },
+        {
+          "k": "b",
+          "label": "No reenviarlo y desmentirlo con datos donde apareció."
+        },
+        {
+          "k": "c",
+          "label": "Comentarlos con tu círculo de amigos."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Hacerlo circular, aunque sea para comentarlo, lo mantiene vivo.",
+      "mensaje": "Los mitos no desaparecen solos: los que acabás de ver siguen circulando hoy."
     }
   ],
   "closing": {

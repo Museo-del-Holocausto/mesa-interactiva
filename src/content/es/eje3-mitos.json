@@ -11,18 +11,20 @@
     "creditPending": "Fuente y crédito a definir"
   },
   "categorias": {
+    "pre": "Religioso precristiano",
     "rel": "Religioso",
     "eco": "Económico",
+    "fin": "Financiero",
     "rac": "Racial",
-    "con": "Conspirativo",
-    "pre": "Precristiano"
+    "con": "Conspirativo"
   },
   "categoriaIconos": {
+    "pre": "landmark",
     "rel": "book-open",
     "eco": "coins",
+    "fin": "coins",
     "rac": "dna",
-    "con": "network",
-    "pre": "landmark"
+    "con": "network"
   },
   "bloques": [
     {
@@ -57,18 +59,18 @@
       "era": "Siglo IV",
       "cat": "rel",
       "frase": "«Los judíos son deicidas»",
-      "origen": "Durante siglos se enseñó que los judíos habían matado a Jesús y, por eso, eran colectivamente culpables de su muerte: es lo que se llamó la acusación de deicidio.",
-      "construccion": "Hoy las principales Iglesias cristianas rechazan esa idea: en 1965, la declaración Nostra Aetate del Concilio Vaticano II rechazó formalmente la culpa colectiva judía. Históricamente, Jesús murió ejecutado por la autoridad romana, y no puede atribuirse responsabilidad colectiva a los judíos de entonces ni, mucho menos, a los judíos posteriores.",
+      "origen": "Durante siglos se enseñó que los judíos habían matado a Jesús y, por eso, eran colectivamente culpables de su muerte: es lo que se llamó la acusación de deicidio. Hoy las principales Iglesias cristianas rechazan esa idea. Históricamente, Jesús murió ejecutado por la autoridad romana. La Iglesia Católica, en el siglo XX, señaló que no puede atribuirse responsabilidad colectiva a los judíos de entonces ni, mucho menos, a los judíos posteriores.",
+      "construccion": "El mito convirtió a los judíos en enemigos religiosos y alimentó siglos de persecución.",
       "clave": "Una acusación religiosa colectiva justificó exclusión y violencia.",
       "eje": "Siglo IV"
     },
     {
       "y": 1144,
-      "era": "1144, Norwich",
+      "era": "Apareció por primera vez en 1144, Norwich",
       "cat": "rel",
-      "frase": "«Los judíos usan sangre cristiana en rituales»",
-      "origen": "En la Edad Media surgió el mito del crimen ritual: la falsa acusación de que los judíos asesinaban niños cristianos para usar su sangre en ceremonias. La acusación es conocida como «libelo de sangre».",
-      "construccion": "El caso de Norwich, en 1144, fue el primero documentado. Fue una de las mentiras más peligrosas: provocó ataques, juicios y matanzas, reapareció durante siglos y persiste hasta hoy.",
+      "frase": "«Libelo de sangre: los judíos usan sangre cristiana en rituales»",
+      "origen": "En la Edad Media surgió el mito del crimen ritual: la falsa acusación de que los judíos asesinaban niños cristianos para usar su sangre en ceremonias.",
+      "construccion": "Fue una de las mentiras más peligrosas y provocó ataques, juicios y matanzas.",
       "clave": "Una mentira religiosa podía convertirse en violencia real.",
       "eje": "1144"
     },
@@ -95,12 +97,22 @@
     {
       "y": 1600,
       "era": "Siglos XVI–XIX",
-      "cat": "eco",
+      "cat": "fin",
       "frase": "«El judío mentiroso y estafador»",
       "origen": "Las restricciones legales y la imagen negativa vinculada a la usura dieron origen a esta acusación.",
-      "construccion": "En cada crisis económica se acusó a los judíos de manipulación financiera. La literatura, el arte, el teatro y más tarde el cine los retrataron como astutos, engañosos y estafadores. Desde el siglo XIX, la familia Rothschild fue convertida en símbolo de un supuesto poder financiero judío mundial.",
+      "construccion": "En cada crisis económica se acusó a los judíos de manipulación financiera. La literatura, el arte, el teatro y más tarde el cine los retrataron como astutos, engañosos y estafadores. La figura de la familia Rothschild, importantes banqueros, se convirtió en un símbolo de esta acusación.",
       "clave": "El estereotipo persiste hoy en teorías que presentan a los judíos como controladores financieros y mediáticos.",
       "eje": "Siglos XVI–XIX"
+    },
+    {
+      "y": 1890,
+      "era": "Fines del siglo XIX",
+      "cat": "rac",
+      "frase": "«Los judíos son una “raza” peligrosa»",
+      "origen": "Una característica del antisemitismo es su capacidad de adaptarse. A fines del siglo XIX, con la emergencia del darwinismo social y teorías pseudocientíficas, se estableció una jerarquía racial, en la que los judíos eran considerados inferiores. Hoy en día, la idea de razas está rechazada por la totalidad de la comunidad científica.",
+      "construccion": "A los judíos se los acusó, de forma contradictoria, de ser capitalistas y comunistas, ricos y revolucionarios, poderosos y peligrosos. Esa flexibilidad permitió usar el antisemitismo como explicación falsa para casi cualquier crisis.",
+      "clave": "El antisemitismo no busca la verdad: necesita un enemigo.",
+      "eje": "Siglo XIX"
     },
     {
       "y": 1903,
@@ -113,24 +125,14 @@
       "eje": "1903"
     },
     {
-      "y": 1935,
-      "era": "Década de 1930",
-      "cat": "rac",
-      "frase": "«Los judíos son una “raza” peligrosa»",
-      "origen": "A fines del siglo XIX, el prejuicio religioso y económico se reformuló con lenguaje pseudocientífico: los judíos dejaron de ser definidos por su religión y pasaron a ser definidos como una “raza”.",
-      "construccion": "El nazismo llevó esa idea al extremo: definió al judío por su ascendencia, lo presentó como una amenaza biológica y convirtió esa clasificación en ley.",
-      "clave": "Cuando el prejuicio se volvió “racial”, integrarse o convertirse dejó de ser una salida: se perseguía a las personas por lo que eran, no por lo que creían.",
-      "eje": "1930"
-    },
-    {
       "y": 2024,
       "era": "Hoy",
       "cat": "con",
       "frase": "«Los judíos tienen doble lealtad»",
       "eje": "Hoy",
-      "origen": "La acusación sostiene que los judíos son más leales a Israel —o entre sí— que a los países donde viven y de los que son ciudadanos.",
-      "construccion": "Es la versión actual de un mito antiguo: el judío como extranjero eterno. Hoy se usa para exigir a personas judías que demuestren su lealtad o que condenen públicamente a Israel.",
-      "clave": "Dudar de la pertenencia de un ciudadano por su identidad no es un debate político: es el mito funcionando."
+      "origen": "Desde hace siglos se acusó a los judíos de no ser plenamente leales al país donde vivían. En la actualidad, este prejuicio reaparece cuando se supone que toda persona judía responde políticamente al Estado de Israel.",
+      "construccion": "Este mito pone en duda la pertenencia de los judíos a la nación en la que viven, los convierte en sospechosos permanentes y favorece la discriminación. También aparece cuando se responsabiliza colectivamente a los judíos por decisiones del Estado de Israel.",
+      "clave": "Criticar políticas de un Estado es legítimo. Atribuir esas decisiones a todos los judíos o sospechar de su lealtad por su identidad es una forma de antisemitismo."
     }
   ],
   "closing": {
