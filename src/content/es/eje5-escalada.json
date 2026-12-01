@@ -1,7 +1,6 @@
 {
   "id": "eje-5-escalada",
   "title": "La escalada del odio",
-  "escala": "grande",
   "ui": {
     "hint": "Deslizá el marcador para recorrer",
     "reveal": "Seguir",
@@ -9,13 +8,18 @@
     "of": "de",
     "pending": "Este nivel todavía no tiene texto.",
     "imagePending": "Imagen pendiente",
-    "creditPending": "Fuente y crédito a definir"
+    "creditPending": "Fuente y crédito a definir",
+    "expand": "Ampliar",
+    "close": "Cerrar",
+    "puntosHint": ""
   },
   "categorias": {
     "pal": "Palabras",
     "exc": "Exclusión",
     "vio": "Violencia"
   },
+  "fotoLayout": "lado",
+  "visor": true,
   "bloques": [
     {
       "k": "origen",
@@ -26,6 +30,11 @@
       "k": "construccion",
       "rot": "Cómo se manifiesta",
       "icono": "eye"
+    },
+    {
+      "k": "caso",
+      "rot": "Ejemplo",
+      "icono": "file-text"
     }
   ],
   "mitos": [
@@ -35,9 +44,14 @@
       "cat": "pal",
       "frase": "Estereotipo",
       "icono": "tag",
-      "origen": "Ideas falsas y generalizaciones sobre los judíos.",
-      "construccion": "Circula sin que nadie lo firme. No parece una agresión: parece un dato conocido.",
-      "eje": "1"
+      "origen": "Ideas falsas y generalizaciones sobre los judíos conforman un estereotipo estigmatizante.",
+      "construccion": "Circula viralmente. Aparenta ser un dato conocido, pero oculta una agresión.",
+      "eje": "1",
+      "imagen": {
+        "src": "images/escalada/mesa/1-estereotipo.jpg",
+        "epigrafe": "Caricatura antisemita francesa que representa a los judíos apoderándose del mundo. Rothschild, la familia de banqueros judíos, aparece representada como un demonio que abraza al mundo. Charles Léandre, Le Rire, 1898.",
+        "puntos": []
+      }
     },
     {
       "y": 2,
@@ -45,9 +59,14 @@
       "cat": "pal",
       "frase": "Chiste degradante",
       "icono": "frown",
-      "origen": "Se presenta el prejuicio como humor.",
+      "origen": "Se disimula el prejuicio como humor.",
       "construccion": "El formato del meme lo vuelve compartible. Quien lo objeta queda como el que no entiende la broma.",
-      "eje": "2"
+      "eje": "2",
+      "imagen": {
+        "src": "images/escalada/mesa/2-chiste.jpg",
+        "epigrafe": "Titular de Infobae sobre los comentarios antisemitas de un profesor en Córdoba.",
+        "puntos": []
+      }
     },
     {
       "y": 3,
@@ -57,7 +76,12 @@
       "icono": "message-square-warning",
       "origen": "El prejuicio se convierte en agresión verbal.",
       "construccion": "Ya no hace falta el chiste. La agresión se hace visible y muchas veces anónima.",
-      "eje": "3"
+      "eje": "3",
+      "imagen": {
+        "src": "images/escalada/mesa/3-insulto.jpg",
+        "epigrafe": "Titulares de La Nación (septiembre de 2025) e Infobae: cánticos antisemitas en un viaje de egresados e insultos en un partido de fútbol infantil.",
+        "puntos": []
+      }
     },
     {
       "y": 4,
@@ -67,7 +91,13 @@
       "icono": "messages-square",
       "origen": "Se difunden mentiras sobre las personas judías.",
       "construccion": "Sin fuente y sin autor. Cuanto más se repite, más se parece a una verdad.",
-      "eje": "4"
+      "eje": "4",
+      "caso": "Ejemplo de mentira antisemita durante la pandemia de COVID-19. La mentira: «Los judíos crearon el coronavirus para enriquecerse vendiendo vacunas y controlar a la población mundial». Difusión original identificada: Telegram y 4chan, entre el 22 y el 23 de marzo de 2020.",
+      "imagen": {
+        "src": "images/escalada/mesa/4-rumor.jpg",
+        "epigrafe": "«Recibí tu vacuna contra el coronavirus»: imagen antisemita difundida en redes en marzo de 2020.",
+        "puntos": []
+      }
     },
     {
       "y": 5,
@@ -75,9 +105,15 @@
       "cat": "exc",
       "frase": "Discriminación",
       "icono": "user-x",
-      "origen": "Se excluye o se trata mal por ser judío.",
-      "construccion": "El prejuicio deja de ser algo que se dice y pasa a ser algo que se hace.",
-      "eje": "5"
+      "origen": "Se excluye o se maltrata por ser judío.",
+      "construccion": "El odio deja de ser algo que se dice y pasa a ser algo que se hace.",
+      "eje": "5",
+      "caso": "Una deportista argentina publicó: «Excepto judíos: ustedes no son bienvenidos».",
+      "imagen": {
+        "src": "images/escalada/mesa/5-discriminacion.jpg",
+        "epigrafe": "Captura de Instagram, septiembre de 2026.",
+        "puntos": []
+      }
     },
     {
       "y": 6,
@@ -87,7 +123,13 @@
       "icono": "landmark",
       "origen": "Se excluye de espacios, servicios o instituciones.",
       "construccion": "Ya no es una persona la que discrimina: es una organización.",
-      "eje": "6"
+      "eje": "6",
+      "caso": "Lincoln Memorial University, Estados Unidos, 2025-2026. En la Facultad de Medicina Osteopática de esta universidad, estudiantes judíos solicitaron cambiar las fechas de exámenes y actividades académicas para poder observar sus festividades religiosas. La universidad rechazó esas solicitudes, mientras que sí concedía adaptaciones comparables a estudiantes no judíos. Una investigación conjunta de autoridades federales estadounidenses documentó esta diferencia de trato. En 2026 se anunció un acuerdo para corregir esas prácticas.",
+      "imagen": {
+        "src": "images/escalada/mesa/6-institucional.jpg",
+        "epigrafe": "Comunicado del Departamento de Salud y Servicios Humanos de los Estados Unidos, 15 de septiembre de 2026.",
+        "puntos": []
+      }
     },
     {
       "y": 7,
@@ -97,7 +139,13 @@
       "icono": "triangle-alert",
       "origen": "Se amenaza con hacer daño.",
       "construccion": "El daño todavía no ocurrió, pero ya tiene destinatario.",
-      "eje": "7"
+      "eje": "7",
+      "caso": "Bahía Blanca, diciembre de 2025. Un usuario de redes sociales publicó mensajes antisemitas, entre ellos: «Los judíos no son bienvenidos, van a tener paredón de fusilamiento y no van a tener Muro de los Lamentos». La Policía Federal identificó y detuvo a un sospechoso de 42 años, investigado por intimidación pública.",
+      "imagen": {
+        "src": "images/escalada/mesa/7-amenaza.jpg",
+        "epigrafe": "Detención del sospechoso por la Policía Federal Argentina.",
+        "puntos": []
+      }
     },
     {
       "y": 8,
@@ -106,8 +154,14 @@
       "frase": "Agresión",
       "icono": "pina",
       "origen": "Se producen ataques físicos o materiales.",
-      "construccion": "Personas heridas, comercios rotos, cementerios y sinagogas atacados.",
-      "eje": "8"
+      "construccion": "Personas heridas, comercios rotos, cementerios profanados y sinagogas atacadas.",
+      "eje": "8",
+      "caso": "Filadelfia, Estados Unidos, 2017. Más de 100 lápidas fueron encontradas derribadas o dañadas en el cementerio judío Mount Carmel. Familias que acudieron a visitar las tumbas de sus seres queridos descubrieron los destrozos. El motivo específico del vandalismo no había sido establecido al momento de las primeras investigaciones.",
+      "imagen": {
+        "src": "images/escalada/mesa/8-agresion.jpg",
+        "epigrafe": "Cementerio judío Mount Carmel, Filadelfia, 2017.",
+        "puntos": []
+      }
     },
     {
       "y": 9,
@@ -117,7 +171,13 @@
       "icono": "crosshair",
       "origen": "Los ataques se planifican y coordinan.",
       "construccion": "Deja de haber agresores sueltos. Hay un grupo, un objetivo y una fecha.",
-      "eje": "9"
+      "eje": "9",
+      "caso": "Majachkalá, Rusia, 29 de octubre de 2023. Una multitud irrumpió en el aeropuerto de Majachkalá, capital de la república rusa de Daguestán, después de que circularan mensajes en redes sociales anunciando la llegada de un avión procedente de Tel Aviv. Los manifestantes buscaban pasajeros israelíes y judíos. Algunos ingresaron a la pista, rodearon aeronaves y exigieron identificar a las personas que llegaban. El aeropuerto tuvo que suspender temporalmente sus operaciones.",
+      "imagen": {
+        "src": "images/escalada/mesa/9-organizada.jpg",
+        "epigrafe": "Aeropuerto de Majachkalá, Daguestán, 29 de octubre de 2023: la multitud rodea un avión en la pista.",
+        "puntos": []
+      }
     },
     {
       "y": 10,
@@ -125,9 +185,15 @@
       "cat": "vio",
       "frase": "Exterminio",
       "icono": "skull",
-      "origen": "La violencia sistemática busca eliminar completamente a un grupo.",
+      "origen": "La violencia sistemática busca eliminar completamente a un grupo. En el siglo XXI, aún no ha sucedido un episodio de esta magnitud contra el pueblo judío.",
       "construccion": "Es el punto al que llegó el proceso que este museo documenta.",
-      "eje": "10"
+      "eje": "10",
+      "caso": "El Holocausto representó un genocidio cuya intención era exterminar a todos los judíos como grupo.",
+      "imagen": {
+        "src": "images/escalada/mesa/10-exterminio.jpg",
+        "epigrafe": "Entrada al campo de exterminio de Auschwitz-Birkenau, Polonia.",
+        "puntos": []
+      }
     }
   ],
   "closing": {

@@ -98,3 +98,33 @@ Todas las devoluciones son de Fede (23/10 y 28/10); el cambio de título lo prop
 - Pedido: Fede (17/9, comentario abierto) pidió sumar imágenes. El documento del módulo traía tres infografías generadas con IA; una copia una foto real (el boicot del 1 de abril de 1933).
 - Qué se hizo: igual que en el Eje 3, un documento de época por etapa, con fuente y crédito en el epígrafe, y puntos tocables: boicot del 1 de abril de 1933 (Bundesarchiv); cuadro oficial de las Leyes de Núremberg, 1935; comercios destruidos en Magdeburgo, noviembre de 1938 (Bundesarchiv); estrella amarilla original (Museo Judío de Westfalia); muro del gueto de Varsovia, 1941 (Bundesarchiv); página 6 del Protocolo de Wannsee, 1942.
 - Redacción nuestra, a validar por Bruno: epígrafes y textos de los 25 puntos.
+
+## Eje 5 — De las redes a la vida real
+
+Devoluciones de Fede (23/10 y 28/10) y de Bruno (28/10). En los rótulos de los niveles Bruno dejó notas de trabajo («Buscar en redes amenazas», «Rusia caso aeropuerto», «Imagen de Birkenau»…); no son texto para el visitante y no se cargaron.
+
+**20. Un ejemplo real en cada nivel de la escalada**
+- Pedido: Fede (23/10) pidió «sumar ejemplos en cada escalón». Bruno (28/10) agregó casos e imágenes.
+- Qué se hizo: cada nivel tiene su imagen (con «Ampliar») y, donde Bruno escribió un caso, un bloque «Ejemplo» con su texto literal. Para que entren los textos largos, la escalada pasó a la tipografía de los otros ejes (antes usaba una más grande pensada para frases cortas).
+
+**21. Nivel 10: «en el siglo XXI aún no ha sucedido»**
+- Pedido: Fede (28/10) agregó «En el siglo XXI, aún no ha sucedido un episodio de esta magnitud».
+- Problema: leída en general, la frase es falsa: en este siglo hubo genocidios reconocidos (por ejemplo, el de los yazidíes, 2014).
+- Qué se hizo: «…un episodio de esta magnitud contra el pueblo judío» (agregado nuestro, a validar).
+
+**22. Nivel 8: el caso no confirma el motivo**
+- Pedido: Bruno (28/10) propuso el cementerio Mount Carmel (Filadelfia, 2017). Su texto termina: «El motivo específico del vandalismo no había sido establecido al momento de las primeras investigaciones».
+- Qué se hizo: se aplicó literal. Como ejemplo de agresión antisemita queda débil; a revisar por Bruno.
+
+**23. Nivel 1: la caricatura de Rothschild se repite**
+- La misma imagen (Le Rire, 1898) ya está en el Eje 3. Se usó igual, porque la eligió Bruno; a considerar si conviene otra.
+
+**24. Nivel 5: recorte de la captura de Instagram**
+- La captura incluía la cara de la autora y una autodefinición partidaria («peronista fachera»). Se recortó desde «Por tal motivo…» hasta el final: se ve la lista y el «excepto judíos», sin la persona ni esa línea.
+
+**25. Niveles con más de una imagen**
+- El visor muestra una imagen por nivel. Nivel 3: los dos titulares (La Nación e Infobae) van juntos en una sola imagen. Nivel 9: de las tres fotos se usó la del avión rodeado en la pista. Nivel 7: se usó solo la foto de la detención (el recorte de la nota mencionaba al Presidente).
+
+**26. Derechos de las imágenes**
+- Titulares de diarios y el comunicado del gobierno de Estados Unidos: uso como cita, con el medio en el epígrafe.
+- Fotos de prensa (cementerio de Filadelfia, aeropuerto de Majachkalá, detención en Bahía Blanca) y la foto de Birkenau: sin crédito ni licencia conocidos. El museo tiene que confirmar si puede usarlas. La de Birkenau se reemplaza por una con licencia libre de Wikimedia Commons.
