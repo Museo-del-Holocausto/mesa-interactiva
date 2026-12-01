@@ -1,8 +1,9 @@
 {
   "id": "eje-2-personas",
   "title": "Una identidad, muchas formas",
-  "columnas": 2,
-  "centro": "Cuatro personas judías.",
+  "columnas": 3,
+  "colorAlElegir": true,
+  "centro": "Seis personas judías.",
   "centroSub": "Tocá cada retrato para conocer a cada una.",
   "lead": "El judaísmo se manifiesta en religión, historia, lenguas, costumbres, memorias, arte y vida comunitaria. Cada persona lo vive a su manera.",
   "ui": {
@@ -58,6 +59,30 @@
         "Participa de una comunidad ortodoxa.",
         "Estudia textos religiosos.",
         "Realiza tareas solidarias en su barrio."
+      ]
+    },
+    {
+      "id": "tamar",
+      "nombre": "Tamar",
+      "estado": "45 años",
+      "imagen": "images/quienes/mesa/tamar.jpg",
+      "items": [
+        "Su familia es de origen etíope.",
+        "Creció en Israel y hoy vive en Córdoba.",
+        "Es ingeniera agrónoma.",
+        "Habla amhárico, hebreo y español."
+      ]
+    },
+    {
+      "id": "martin",
+      "nombre": "Martín",
+      "estado": "52 años",
+      "imagen": "images/quienes/mesa/martin.jpg",
+      "items": [
+        "Se convirtió al judaísmo a los 30 años.",
+        "Es kinesiólogo.",
+        "Va a la sinagoga de su barrio los sábados.",
+        "Toca la batería en una banda de rock."
       ]
     }
   ]

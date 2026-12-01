@@ -43,12 +43,22 @@ export class Vidas {
     });
   }
 
+  /**
+   * Con `colorAlElegir`, los retratos se cargan siempre en color y la grilla
+   * los apaga a gris por CSS: el elegido es el único que se ve en color.
+   * @param {string} ruta
+   */
+  #foto(ruta) {
+    return this.#data.colorAlElegir ? ruta.replace('/mesa/', '/mesa/color/') : fotoDe(ruta);
+  }
+
   #build() {
     const t = this.#data.ui;
     const root = document.createElement('div');
     root.className = 'vid';
     // Pocas personas: retratos más grandes en menos columnas.
     if (this.#data.columnas) root.dataset.cols = String(this.#data.columnas);
+    if (this.#data.colorAlElegir) root.dataset.colorElegido = 'true';
 
     root.innerHTML = `
       <section class="vid__scene" data-scene="intro">
@@ -66,7 +76,7 @@ export class Vidas {
             .map(
               (p, i) => `<button class="vid__tile" type="button" data-index="${i}">
                 <span class="vid__tilephoto" data-foto="${Boolean(p.imagen)}">${
-                  p.imagen ? `<img src="${fotoDe(p.imagen)}" alt="" />` : ''
+                  p.imagen ? `<img src="${this.#foto(p.imagen)}" alt="" />` : ''
                 }</span>
                 <span class="vid__tilename">${p.nombre}</span>
               </button>`,
@@ -142,7 +152,7 @@ export class Vidas {
     retrato.dataset.foto = String(Boolean(persona.imagen));
     img.hidden = !persona.imagen;
     if (persona.imagen) {
-      img.src = fotoDe(persona.imagen);
+      img.src = this.#foto(persona.imagen);
       img.alt = persona.nombre;
     }
 

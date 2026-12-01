@@ -26,3 +26,7 @@ Casos en los que aplicar el texto literal de las sugerencias (Docs, 23/10 al 1/1
 - Qué se hizo: «Una identidad, muchas formas» pasa a ser un mosaico de cuatro retratos; al tocar uno se ve su tarjeta con el texto literal de Bruno. Debajo de los retratos queda el cierre del documento original: «La apariencia no permite conocer…».
 - Redacción nuestra (no la mandaron): pantalla de entrada «Cuatro personas judías. / Tocá cada retrato para conocer a cada una.» y el subtítulo del menú.
 - Fotos: no las mandaron. Las cuatro son retratos generados con IA (personas inventadas), sin ningún rasgo o símbolo que indique que son judías, para que la pregunta «¿Podías saber todo esto solamente mirando sus rostros?» siga teniendo sentido. El museo tiene que estar al tanto; se sugiere un rótulo tipo «Imágenes ilustrativas».
+
+**5. Dos fichas más, propuestas por nosotros (a validar por Bruno)**
+- Motivo: con cuatro personas el módulo quedaba corto y con poca diversidad de orígenes.
+- Qué se hizo: se sumaron Tamar (45 años, de familia de origen etíope) y Martín (52 años, se convirtió al judaísmo de adulto), con el mismo formato de las fichas de Bruno. Texto y retratos son nuestros: Bruno tiene que validarlos o descartarlos.

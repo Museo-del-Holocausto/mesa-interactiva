@@ -2437,6 +2437,26 @@
   color: var(--ink-500);
 }
 
+/* Eje 2: la grilla en gris y el elegido en color. */
+.vid[data-color-elegido='true'] .vid__tilephoto img {
+  filter: grayscale(1);
+  transition: filter var(--dur-base) var(--ease-out), opacity var(--dur-base) var(--ease-out);
+}
+
+.vid[data-color-elegido='true'] .vid__tile[data-on='true'] .vid__tilephoto img {
+  filter: none;
+}
+
+/* Seis personas (Eje 2): tres columnas en dos filas. */
+.vid[data-cols='3'] .vid__grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.vid[data-cols='3'] .vid__tilename {
+  font-size: 20px;
+}
+
 /* Cuatro personas (Eje 2): dos columnas, retratos más grandes. */
 .vid[data-cols='2'] .vid__grid {
   grid-template-columns: repeat(2, 1fr);
