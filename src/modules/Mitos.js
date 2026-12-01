@@ -135,7 +135,7 @@ export class Mitos {
 
       <article class="mit__card">
         <figure class="mit__figura" hidden>
-          <div class="mit__foto"><div class="mit__fondo"></div><img alt="" /><span class="mit__pendiente">${t.imagePending ?? ''}</span>
+          <div class="mit__foto"><div class="mit__fondo"></div><img alt="" /><span class="mit__pendiente">${t.imagePending ?? ''}</span><div class="mit__cita" hidden></div>
             <button class="mit__ampliar" type="button" data-act="ampliar" hidden>${icono('maximize-2')}<span>${t.expand ?? ''}</span></button></div>
           <figcaption data-slot="epigrafe"></figcaption>
         </figure>
@@ -333,6 +333,33 @@ export class Mitos {
     const figura = this.el.querySelector('.mit__figura');
     const img = figura.querySelector('img');
     const src = m.imagen?.src;
+    // Cita en lugar de imagen: el texto de una publicación o un titular, armado
+    // con la tipografía de la mesa en vez de mostrar la captura de pantalla.
+    const cita = figura.querySelector('.mit__cita');
+    const citas = m.imagen?.cita;
+    cita.hidden = !citas;
+    figura.dataset.cita = String(Boolean(citas));
+    if (citas) {
+      card.dataset.foto = 'true';
+      figura.hidden = false;
+      figura.dataset.pendiente = 'false';
+      img.hidden = true;
+      figura.querySelector('.mit__ampliar').hidden = true;
+      figura.querySelector('.mit__fondo').style.backgroundImage = 'none';
+      cita.dataset.n = String(citas.length);
+      cita.style.setProperty('--c', `var(--${m.cat})`);
+      cita.innerHTML = citas
+        .map(
+          (c) =>
+            `<div class="mit__citaitem"><p class="mit__citatxt">${c.texto}</p><p class="mit__citafuente">${c.fuente}</p></div>`,
+        )
+        .join('');
+      this.#set('epigrafe', m.imagen.epigrafe ?? '');
+      if (!immediate) {
+        gsap.fromTo(cita, { autoAlpha: 0, y: baja ? -16 : 16 }, { autoAlpha: 1, y: 0, duration: MOTION.dur.entrada, ease: MOTION.ease.firme, clearProps: 'all' });
+      }
+      return;
+    }
     // Con `imagenesPendientes`, el lugar de la foto se ve aunque falte el
     // archivo: recuadro vacío y el epígrafe previsto, para discutir el layout.
     const pendiente = !src && Boolean(this.#data.imagenesPendientes);

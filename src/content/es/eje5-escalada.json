@@ -63,9 +63,13 @@
       "construccion": "El formato del meme lo vuelve compartible. Quien lo objeta queda como el que no entiende la broma.",
       "eje": "2",
       "imagen": {
-        "src": "images/escalada/mesa/2-chiste.jpg",
-        "epigrafe": "Titular de Infobae sobre los comentarios antisemitas de un profesor en Córdoba.",
-        "puntos": []
+        "cita": [
+          {
+            "texto": "«Le doy el aguinaldo a quien encuentre un judío pobre».",
+            "fuente": "Un profesor, en clase · Córdoba"
+          }
+        ],
+        "epigrafe": "Comentarios antisemitas de un profesor en Córdoba. Fuente: Infobae."
       }
     },
     {
@@ -78,9 +82,13 @@
       "construccion": "Ya no hace falta el chiste. La agresión se hace visible y muchas veces anónima.",
       "eje": "3",
       "imagen": {
-        "src": "images/escalada/mesa/3-insulto.jpg",
-        "epigrafe": "Titulares de La Nación (septiembre de 2025) e Infobae: cánticos antisemitas en un viaje de egresados e insultos en un partido de fútbol infantil.",
-        "puntos": []
+        "cita": [
+          {
+            "texto": "«Hay que matar judíos».",
+            "fuente": "Partido de fútbol infantil · Liga LIDE"
+          }
+        ],
+        "epigrafe": "El partido entre Hebraica y Mitre fue suspendido por los insultos (Infobae). En septiembre de 2025, alumnos de una escuela privada también fueron repudiados por cánticos antisemitas en su viaje de egresados (La Nación)."
       }
     },
     {
@@ -92,11 +100,14 @@
       "origen": "Se difunden mentiras sobre las personas judías.",
       "construccion": "Sin fuente y sin autor. Cuanto más se repite, más se parece a una verdad.",
       "eje": "4",
-      "caso": "Ejemplo de mentira antisemita durante la pandemia de COVID-19. La mentira: «Los judíos crearon el coronavirus para enriquecerse vendiendo vacunas y controlar a la población mundial». Difusión original identificada: Telegram y 4chan, entre el 22 y el 23 de marzo de 2020.",
       "imagen": {
-        "src": "images/escalada/mesa/4-rumor.jpg",
-        "epigrafe": "«Recibí tu vacuna contra el coronavirus»: imagen antisemita difundida en redes en marzo de 2020.",
-        "puntos": []
+        "cita": [
+          {
+            "texto": "«Los judíos crearon el coronavirus para enriquecerse vendiendo vacunas y controlar a la población mundial».",
+            "fuente": "Telegram y 4chan · marzo de 2020"
+          }
+        ],
+        "epigrafe": "Ejemplo de mentira antisemita durante la pandemia de COVID-19. Difusión original identificada: Telegram y 4chan, entre el 22 y el 23 de marzo de 2020."
       }
     },
     {
@@ -108,11 +119,14 @@
       "origen": "Se excluye o se maltrata por ser judío.",
       "construccion": "El odio deja de ser algo que se dice y pasa a ser algo que se hace.",
       "eje": "5",
-      "caso": "Una deportista argentina publicó: «Excepto judíos: ustedes no son bienvenidos».",
       "imagen": {
-        "src": "images/escalada/mesa/5-discriminacion.jpg",
-        "epigrafe": "Captura de Instagram, septiembre de 2026.",
-        "puntos": []
+        "cita": [
+          {
+            "texto": "«Excepto judíos: ustedes no son bienvenidos».",
+            "fuente": "Instagram · septiembre de 2026"
+          }
+        ],
+        "epigrafe": "Publicación de una deportista argentina."
       }
     },
     {
@@ -126,9 +140,13 @@
       "eje": "6",
       "caso": "Lincoln Memorial University, Estados Unidos, 2025-2026. En la Facultad de Medicina Osteopática de esta universidad, estudiantes judíos solicitaron cambiar las fechas de exámenes y actividades académicas para poder observar sus festividades religiosas. La universidad rechazó esas solicitudes, mientras que sí concedía adaptaciones comparables a estudiantes no judíos. Una investigación conjunta de autoridades federales estadounidenses documentó esta diferencia de trato. En 2026 se anunció un acuerdo para corregir esas prácticas.",
       "imagen": {
-        "src": "images/escalada/mesa/6-institucional.jpg",
-        "epigrafe": "Comunicado del Departamento de Salud y Servicios Humanos de los Estados Unidos, 15 de septiembre de 2026.",
-        "puntos": []
+        "cita": [
+          {
+            "texto": "«Acuerdo que pone fin a la discriminación contra estudiantes judíos en Lincoln Memorial University».",
+            "fuente": "Gobierno de Estados Unidos · 15 de septiembre de 2026"
+          }
+        ],
+        "epigrafe": "Comunicado de la Oficina de Derechos Civiles del Departamento de Salud y Servicios Humanos de los Estados Unidos (traducción)."
       }
     },
     {

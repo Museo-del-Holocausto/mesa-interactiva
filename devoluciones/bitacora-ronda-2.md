@@ -128,3 +128,8 @@ Devoluciones de Fede (23/10 y 28/10) y de Bruno (28/10). En los rótulos de los 
 **26. Derechos de las imágenes**
 - Titulares de diarios y el comunicado del gobierno de Estados Unidos: uso como cita, con el medio en el epígrafe.
 - Fotos de prensa (cementerio de Filadelfia, aeropuerto de Majachkalá, detención en Bahía Blanca) y la foto de Birkenau: sin crédito ni licencia conocidos. El museo tiene que confirmar si puede usarlas. La de Birkenau se reemplaza por una con licencia libre de Wikimedia Commons.
+
+**27. Capturas y meme: se reemplazan por citas**
+- Problema: en la mesa, las capturas de diarios y de Instagram se veían pixeladas y el meme de las vacunas ocupaba media pantalla. En una pieza que enseña a no hacer circular el odio, mostrar el meme tal cual lo vuelve a difundir.
+- Qué se hizo: en los niveles 2 a 6, la frase va escrita con la tipografía de la mesa, con la fuente y la fecha debajo; el medio queda en el epígrafe. El meme del nivel 4 no se muestra: se cita la mentira. En los niveles 4 y 5 el bloque «Ejemplo» repetía la misma frase que la cita, así que su información pasó al epígrafe. Las capturas originales quedan guardadas (no se publican). Esto deja sin efecto el recorte de la entrada 24.
+- Nivel 6: la cita es el título del comunicado oficial, traducido por nosotros.
