@@ -96,4 +96,5 @@ Todas las devoluciones son de Fede (23/10 y 28/10); el cambio de título lo prop
 
 **19. Imágenes del Eje 4**
 - Pedido: Fede (17/9, comentario abierto) pidió sumar imágenes. El documento del módulo traía tres infografías generadas con IA; una copia una foto real (el boicot del 1 de abril de 1933).
-- Qué se hace: igual que en el Eje 3, un documento de época por etapa, con fuente y crédito, y puntos tocables. Mientras tanto la pantalla muestra «Imagen pendiente».
+- Qué se hizo: igual que en el Eje 3, un documento de época por etapa, con fuente y crédito en el epígrafe, y puntos tocables: boicot del 1 de abril de 1933 (Bundesarchiv); cuadro oficial de las Leyes de Núremberg, 1935; comercios destruidos en Magdeburgo, noviembre de 1938 (Bundesarchiv); estrella amarilla original (Museo Judío de Westfalia); muro del gueto de Varsovia, 1941 (Bundesarchiv); página 6 del Protocolo de Wannsee, 1942.
+- Redacción nuestra, a validar por Bruno: epígrafes y textos de los 25 puntos.

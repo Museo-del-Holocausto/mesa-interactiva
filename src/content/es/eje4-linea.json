@@ -29,7 +29,6 @@
   },
   "fotoLayout": "lado",
   "visor": true,
-  "imagenesPendientes": true,
   "bloques": [
     {
       "k": "origen",
@@ -56,7 +55,31 @@
       "origen": "Cuando Adolf Hitler llegó al poder en 1933, el antisemitismo se transformó en una política central del Estado alemán.",
       "construccion": "Boicot contra comercios judíos. Expulsión de empleados judíos de la administración pública. Exclusión de abogados, jueces, médicos y docentes. Imposición de cupos para estudiantes judíos. Proscripción de los judíos de universidades, instituciones culturales y Fuerzas Armadas.",
       "clave": "Mediante el proceso denominado «arianización», comercios, empresas y propiedades judías fueron confiscados o transferidos de manera forzada a propietarios considerados «arios».",
-      "eje": "1933"
+      "eje": "1933",
+      "imagen": {
+        "src": "images/politicas/mesa/1-boicot.jpg",
+        "epigrafe": "Berlín, 1 de abril de 1933: miembros de las SA pegan un cartel en la vidriera de un comercio durante el boicot a los negocios judíos. Foto: Bundesarchiv, Bild 102-14468 / Georg Pahl (CC BY-SA 3.0).",
+        "puntos": [
+          {
+            "x": 0.555,
+            "y": 0.15,
+            "titulo": "El cartel",
+            "texto": "«¡Alemanes! ¡Defiéndanse! ¡No les compren a los judíos!». El boicot presentaba a los comerciantes judíos como enemigos de los que había que defenderse."
+          },
+          {
+            "x": 0.7,
+            "y": 0.41,
+            "titulo": "El brazalete",
+            "texto": "Las SA eran la fuerza de choque del partido nazi. Su presencia en la puerta era una amenaza para quien quisiera entrar a comprar."
+          },
+          {
+            "x": 0.08,
+            "y": 0.46,
+            "titulo": "La que pasa",
+            "texto": "El boicot duró un día y muchos alemanes siguieron comprando en negocios judíos. Pero fue el comienzo de la exclusión económica organizada por el Estado."
+          }
+        ]
+      }
     },
     {
       "y": 1935,
@@ -66,7 +89,61 @@
       "origen": "El 15 de septiembre de 1935 el régimen nazi aprobó leyes que dieron un marco jurídico a la exclusión racial de los judíos. Se legaliza la discriminación y se les retira su condición de ciudadanos.",
       "construccion": "La Ley de Ciudadanía del Reich estableció que solamente las personas consideradas de «sangre alemana o afín» podían ser ciudadanos con plenos derechos políticos: los judíos quedaron reducidos a la condición de súbditos. La Ley para la Protección de la Sangre y el Honor Alemanes prohibió los matrimonios y las relaciones entre judíos y personas consideradas de «sangre alemana».",
       "clave": "Los decretos posteriores definieron quién debía ser considerado judío según la ascendencia de sus abuelos. Con cuatro o tres abuelos judíos se consideraba a la persona «judío pleno»; mientras que con dos o un abuelo judío, se los consideraba «mischlinge» (mestizos), quienes no fueron sometidos al mismo proceso de discriminación y persecución.",
-      "eje": "1935"
+      "eje": "1935",
+      "imagen": {
+        "src": "images/politicas/mesa/2-nuremberg.jpg",
+        "epigrafe": "«Las Leyes de Núremberg», cuadro oficial de 1935 que enseñaba a clasificar a las personas según sus abuelos. Dominio público.",
+        "puntos": [
+          {
+            "x": 0.5,
+            "y": 0.06,
+            "titulo": "El título",
+            "texto": "«Las Leyes de Núremberg». El Estado imprimió cuadros como este para que cualquiera pudiera aplicar la clasificación racial."
+          },
+          {
+            "x": 0.11,
+            "y": 0.19,
+            "titulo": "«De sangre alemana»",
+            "texto": "Cuatro abuelos no judíos, dibujados como círculos blancos. Solo estas personas podían ser ciudadanas del Reich con plenos derechos."
+          },
+          {
+            "x": 0.3,
+            "y": 0.19,
+            "titulo": "«Mestizo de segundo grado»",
+            "texto": "Un abuelo judío, dibujado como círculo negro."
+          },
+          {
+            "x": 0.49,
+            "y": 0.19,
+            "titulo": "«Mestizo de primer grado»",
+            "texto": "Dos abuelos judíos."
+          },
+          {
+            "x": 0.69,
+            "y": 0.19,
+            "titulo": "«Judío»",
+            "texto": "Tres o cuatro abuelos judíos. Lo que la persona creyera o cómo se reconociera a sí misma no contaba."
+          },
+          {
+            "x": 0.3,
+            "y": 0.4,
+            "titulo": "«Matrimonio prohibido»",
+            "texto": "El cuadro también indica qué matrimonios estaban permitidos, cuáles necesitaban autorización y cuáles estaban prohibidos."
+          },
+          {
+            "x": 0.55,
+            "y": 0.72,
+            "titulo": "«Casos especiales»",
+            "texto": "Un «mestizo» podía pasar a ser considerado judío si practicaba la religión judía o si se casaba con una persona judía."
+          },
+          {
+            "x": 0.86,
+            "y": 0.75,
+            "titulo": "Las leyes",
+            "texto": "La Ley de Ciudadanía del Reich y la Ley para la Protección de la Sangre, del 15 de septiembre de 1935, con sus decretos del 14 de noviembre."
+          }
+        ]
+      }
     },
     {
       "y": 1938,
@@ -76,7 +153,37 @@
       "origen": "En la noche del 9 al 10 de noviembre de 1938 el régimen coordinó un pogromo en toda Alemania, Austria y los Sudetes, territorio checo anexado al Reich. Se lo conoce como la Noche de los Cristales Rotos, por los vidrios que cubrieron las calles.",
       "construccion": "Cientos de sinagogas fueron incendiadas y saqueadas y unos 7.500 comercios y viviendas judías fueron destruidos. Judíos fueron asesinados y cerca de 30.000 hombres judíos fueron arrestados y enviados a campos de concentración.",
       "clave": "A las víctimas se les impuso además una multa colectiva por los daños y el Estado confiscó las indemnizaciones de sus seguros.",
-      "eje": "1938"
+      "eje": "1938",
+      "imagen": {
+        "src": "images/politicas/mesa/3-pogromo.jpg",
+        "epigrafe": "Magdeburgo, noviembre de 1938: vidrieras destruidas de comercios judíos después del pogromo. Foto: Bundesarchiv, Bild 146-1970-083-42 (CC BY-SA 3.0).",
+        "puntos": [
+          {
+            "x": 0.68,
+            "y": 0.4,
+            "titulo": "Los vidrios rotos",
+            "texto": "Los vidrios que cubrieron las calles le dieron nombre a esa noche: la Noche de los Cristales Rotos."
+          },
+          {
+            "x": 0.62,
+            "y": 0.72,
+            "titulo": "La vidriera",
+            "texto": "El interior del negocio fue destrozado y saqueado."
+          },
+          {
+            "x": 0.88,
+            "y": 0.13,
+            "titulo": "El negocio",
+            "texto": "Hermanns & Froitzheim, una tienda de ropa para hombres de la ciudad."
+          },
+          {
+            "x": 0.12,
+            "y": 0.62,
+            "titulo": "La vereda",
+            "texto": "Los vecinos pasan frente a los destrozos. El pogromo se hizo a la vista de todos."
+          }
+        ]
+      }
     },
     {
       "y": 1939,
@@ -86,7 +193,37 @@
       "origen": "El régimen nazi obligó a los judíos bajo su dominio e influencia a portar un distintivo representado con una estrella amarilla con el objetivo de identificarlos y separarlos de la sociedad.",
       "construccion": "A medida que el nazismo se extendía por Europa, más y más judíos eran obligados a llevar la estrella amarilla, que tuvo diferentes diseños según el país en donde se estuviera.",
       "clave": "El uso fue obligatorio y fue parte del proceso de deshumanización y posterior exterminio al que fueron sometidos los judíos europeos.",
-      "eje": "1939"
+      "eje": "1939",
+      "imagen": {
+        "src": "images/politicas/mesa/4-estrella.jpg",
+        "epigrafe": "Estrella amarilla con la palabra «Jude» (judío). Museo Judío de Westfalia, Dorsten. Foto: Daniel Ullrich (CC BY-SA 3.0).",
+        "puntos": [
+          {
+            "x": 0.5,
+            "y": 0.45,
+            "titulo": "La palabra",
+            "texto": "«Jude», judío en alemán, escrito con letras que imitan el alfabeto hebreo."
+          },
+          {
+            "x": 0.5,
+            "y": 0.12,
+            "titulo": "La estrella",
+            "texto": "La estrella de David, símbolo del judaísmo, convertida por el régimen en una marca para señalar y separar."
+          },
+          {
+            "x": 0.78,
+            "y": 0.72,
+            "titulo": "Cosida a la ropa",
+            "texto": "En Alemania fue obligatoria desde septiembre de 1941. Se llevaba cosida del lado izquierdo del pecho, y las propias personas judías debían pagarla."
+          },
+          {
+            "x": 0.2,
+            "y": 0.27,
+            "titulo": "Antes, en Polonia",
+            "texto": "En la Polonia ocupada, desde noviembre de 1939 los judíos fueron obligados a llevar un brazalete blanco con una estrella azul."
+          }
+        ]
+      }
     },
     {
       "y": 1941,
@@ -96,7 +233,25 @@
       "origen": "Tras la invasión de Polonia, las autoridades alemanas concentraron a la población judía en sectores segregados de las ciudades. Se establecieron más de 1.000 guetos en la Europa oriental.",
       "construccion": "El de Varsovia fue el mayor. Quedó amurallado el 15 de noviembre de 1940: cerca de 450.000 personas (el 30% de la población) encerradas en el 2,4% de la superficie de la ciudad, con una ración oficial de 184 calorías diarias por persona, el equivalente a una manzana.",
       "clave": "Entre 1940 y mediados de 1942, hambre, hacinamiento, epidemias y temperaturas extremas incrementaron exponencialmente la mortandad en los guetos, provocando una crisis humanitaria en la que murieron cientos de miles de personas.",
-      "eje": "1939–44"
+      "eje": "1939–44",
+      "imagen": {
+        "src": "images/politicas/mesa/5-guetos.jpg",
+        "epigrafe": "Varsovia, mayo de 1941: el muro del gueto en la plaza Żelaznej Bramy. Foto: Bundesarchiv, Bild 101I-134-0791-29A / Ludwig Knobloch (CC BY-SA 3.0).",
+        "puntos": [
+          {
+            "x": 0.45,
+            "y": 0.85,
+            "titulo": "El muro",
+            "texto": "Construido por orden alemana. Desde noviembre de 1940 encerró a cerca de 450.000 personas."
+          },
+          {
+            "x": 0.47,
+            "y": 0.55,
+            "titulo": "La ciudad",
+            "texto": "La vida de la ciudad pasaba junto al muro: tranvías, carros y peatones, a metros de un lugar donde la gente moría de hambre."
+          }
+        ]
+      }
     },
     {
       "y": 1943,
@@ -106,7 +261,37 @@
       "origen": "A partir de la invasión a la Unión Soviética en 1941, comenzó una política de exterminio, que se expandió a todos los judíos europeos desde el año 1942 con la aplicación de la llamada «Solución final».",
       "clave": "La discriminación administrativa y económica, el aislamiento en guetos y la violencia estatal fueron el camino que permitió la destrucción de seis millones de vidas.",
       "construccion": "Durante la etapa genocida, coexistieron como método de matanza los fusilamientos con los campos de exterminio y sus cámaras de gas.",
-      "eje": "1941–45"
+      "eje": "1941–45",
+      "imagen": {
+        "src": "images/politicas/mesa/6-wannsee.jpg",
+        "epigrafe": "Protocolo de la Conferencia de Wannsee, Berlín, 20 de enero de 1942, página 6: la lista de judíos por país que la «Solución final» se proponía alcanzar. Archivo Político del Ministerio de Relaciones Exteriores de Alemania. Dominio público.",
+        "puntos": [
+          {
+            "x": 0.5,
+            "y": 0.22,
+            "titulo": "«País» y «Cantidad»",
+            "texto": "Adolf Eichmann, a cargo de organizar las deportaciones, preparó esta lista para la reunión."
+          },
+          {
+            "x": 0.6,
+            "y": 0.385,
+            "titulo": "«Libre de judíos»",
+            "texto": "Así figura Estonia. Para enero de 1942, sus judíos ya habían sido asesinados en fusilamientos."
+          },
+          {
+            "x": 0.28,
+            "y": 0.55,
+            "titulo": "La columna B",
+            "texto": "Incluye países aliados, neutrales y enemigos de Alemania, como Inglaterra, Suecia, Suiza o España. El plan alcanzaba a todos los judíos de Europa."
+          },
+          {
+            "x": 0.82,
+            "y": 0.89,
+            "titulo": "«En total: más de 11.000.000»",
+            "texto": "Las cifras no eran exactas, pero funcionaron como un objetivo de exterminio."
+          }
+        ]
+      }
     }
   ],
   "closing": {
