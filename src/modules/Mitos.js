@@ -31,6 +31,8 @@ export class Mitos {
   #data;
   #onExit;
   #rotary = new Rotary();
+  #visorAbierto = false;
+  #punto = -1;
   #index = -1;
   /** Bloques abiertos en cada mito. Se recuerda al volver. */
   #abiertos = [];
@@ -55,6 +57,8 @@ export class Mitos {
 
   /** Deslizar: la altura del marcador elige el mito. */
   applyPosition(_x, y, _w, h) {
+    // Con la imagen ampliada, mover el marcador no cambia de mito.
+    if (this.#visorAbierto) return;
     const top = h * RAIL_TOP;
     const span = h * (RAIL_BOTTOM - RAIL_TOP);
     const n = this.#data.mitos.length;
@@ -65,6 +69,11 @@ export class Mitos {
   /** Girar: abre el bloque siguiente del mito actual, o cierra el ultimo. */
   applyRotation(rotation) {
     this.#rotary.feed(rotation, 45, (direction) => {
+      if (this.#visorAbierto) {
+        const n = this.#mito?.imagen?.puntos?.length ?? 0;
+        if (n) this.#elegirPunto((this.#punto + direction + n) % n);
+        return;
+      }
       if (direction > 0) this.#revelar();
       else this.#ocultar();
     });
@@ -93,6 +102,9 @@ export class Mitos {
     // Piezas de texto corto (la escalada) usan una escala más grande: con la
     // escala de siempre dejaban media pantalla vacía.
     if (this.#data.escala) root.dataset.escala = this.#data.escala;
+    // Foto en banda: ocupa todo el ancho de la ficha, entre el título y los
+    // bloques, con la imagen entera centrada y un fondo desenfocado de sí misma.
+    if (this.#data.fotoLayout) root.dataset.fotoLayout = this.#data.fotoLayout;
     root.innerHTML = `
       <div class="mit__rail">
         <div class="mit__line"></div>
@@ -123,7 +135,8 @@ export class Mitos {
 
       <article class="mit__card">
         <figure class="mit__figura" hidden>
-          <div class="mit__foto"><img alt="" /></div>
+          <div class="mit__foto"><div class="mit__fondo"></div><img alt="" /><span class="mit__pendiente">${t.imagePending ?? ''}</span>
+            <button class="mit__ampliar" type="button" data-act="ampliar" hidden>${icono('maximize-2')}<span>${t.expand ?? ''}</span></button></div>
           <figcaption data-slot="epigrafe"></figcaption>
         </figure>
         <p class="mit__meta">
@@ -141,7 +154,23 @@ export class Mitos {
           <ol class="mit__pasos">${this.#data.bloques.map(() => '<li></li>').join('')}</ol>
           <span class="mit__listo" hidden>${icono('check')}</span>
         </div>
-      </article>`;
+      </article>
+
+      <section class="mit__visor" hidden>
+        <div class="mit__visorimg">
+          <div class="mit__lienzo"><img alt="" /><div class="mit__puntos"></div></div>
+        </div>
+        <aside class="mit__visorpanel">
+          <p class="mit__visorepi" data-slot="visorEpigrafe"></p>
+          <p class="mit__visorhint" data-slot="visorHint"></p>
+          <div class="mit__punto">
+            <p class="mit__puntonum" data-slot="puntoNum"></p>
+            <h2 class="mit__puntotit" data-slot="puntoTit"></h2>
+            <p class="mit__puntotxt" data-slot="puntoTxt"></p>
+          </div>
+          <button class="mit__btn mit__cerrar" type="button" data-act="cerrar">${icono('x')}<span>${t.close ?? ''}</span></button>
+        </aside>
+      </section>`;
 
     root.addEventListener('pointerdown', (event) => {
       // Solo el boton principal. El secundario tiene que llegar al navegador.
@@ -153,6 +182,26 @@ export class Mitos {
       if (tick?.dataset.index) {
         event.stopPropagation();
         this.#select(Number.parseInt(tick.dataset.index, 10));
+        return;
+      }
+      if (target.closest('[data-act="ampliar"]')) {
+        event.stopPropagation();
+        this.#abrirVisor();
+        return;
+      }
+      if (target.closest('[data-act="cerrar"]')) {
+        event.stopPropagation();
+        this.#cerrarVisor();
+        return;
+      }
+      const punto = target.closest('.mit__pt');
+      if (punto?.dataset.index) {
+        event.stopPropagation();
+        this.#elegirPunto(Number.parseInt(punto.dataset.index, 10));
+        return;
+      }
+      if (this.#visorAbierto) {
+        event.stopPropagation();
         return;
       }
       if (target.closest('[data-act="revelar"]')) {
@@ -167,6 +216,24 @@ export class Mitos {
       li.style.top = `${(RAIL_TOP + (i / (n - 1)) * (RAIL_BOTTOM - RAIL_TOP)) * 100}%`;
     });
 
+    if (this.#data.fotoLayout === 'banda') {
+      root.querySelector('.mit__titulo').after(root.querySelector('.mit__figura'));
+    }
+    // Foto al lado: debajo del título, la imagen a la izquierda con alto fijo
+    // (el ancho sale de su proporción) y el texto a su derecha.
+    if (this.#data.fotoLayout === 'lado') {
+      const cuerpo = document.createElement('div');
+      cuerpo.className = 'mit__cuerpo';
+      const texto = document.createElement('div');
+      texto.className = 'mit__texto';
+      root.querySelector('.mit__titulo').after(cuerpo);
+      cuerpo.append(root.querySelector('.mit__figura'), texto);
+      texto.append(
+        root.querySelector('.mit__bloques'),
+        root.querySelector('.mit__vacio'),
+        root.querySelector('.mit__acciones'),
+      );
+    }
     return root;
   }
 
@@ -182,6 +249,7 @@ export class Mitos {
   #select(index, immediate = false) {
     if (index === this.#index) return;
     const baja = index > this.#index;
+    if (this.#visorAbierto) this.#cerrarVisor(true);
     this.#index = index;
     // Apenas el visitante recorre, la instrucción ya cumplió y se apaga.
     if (!immediate) this.el.dataset.guiado = 'true';
@@ -265,10 +333,18 @@ export class Mitos {
     const figura = this.el.querySelector('.mit__figura');
     const img = figura.querySelector('img');
     const src = m.imagen?.src;
-    card.dataset.foto = String(Boolean(src));
-    figura.hidden = !src;
+    // Con `imagenesPendientes`, el lugar de la foto se ve aunque falte el
+    // archivo: recuadro vacío y el epígrafe previsto, para discutir el layout.
+    const pendiente = !src && Boolean(this.#data.imagenesPendientes);
+    card.dataset.foto = String(Boolean(src) || pendiente);
+    figura.hidden = !src && !pendiente;
+    figura.dataset.pendiente = String(pendiente);
+    img.hidden = !src;
+    if (pendiente) this.#set('epigrafe', m.imagen?.epigrafe ?? '');
+    figura.querySelector('.mit__ampliar').hidden = !src || !this.#data.visor;
     if (!src) return;
     img.src = fotoDe(src);
+    figura.querySelector('.mit__fondo').style.backgroundImage = `url("${img.src}")`;
     img.alt = m.imagen.epigrafe ?? '';
     this.#set('epigrafe', m.imagen.epigrafe);
     if (immediate) return;
@@ -347,6 +423,78 @@ export class Mitos {
     // Último recurso, con todo leído: el botón ya no hace nada y se va.
     const total = this.#bloquesDe().length;
     if (sobra() && this.#abiertos[this.#index] >= total) acciones.dataset.sobra = 'true';
+  }
+
+  /**
+   * La imagen a pantalla completa, con puntos para tocar. Cada punto explica
+   * una parte de la imagen; girar el marcador los recorre en orden.
+   */
+  #abrirVisor() {
+    const m = this.#mito;
+    const src = m?.imagen?.src;
+    if (!src) return;
+    const t = this.#data.ui;
+    const visor = this.el.querySelector('.mit__visor');
+    visor.querySelector('img').src = fotoDe(src);
+    const puntos = (m.imagen.puntos ?? []).filter((p) => p.x != null && p.y != null);
+    const capa = visor.querySelector('.mit__puntos');
+    capa.replaceChildren();
+    puntos.forEach((p, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'mit__pt';
+      b.dataset.index = String(i);
+      b.style.left = `${p.x * 100}%`;
+      b.style.top = `${p.y * 100}%`;
+      b.innerHTML = `<span>${i + 1}</span>`;
+      capa.append(b);
+    });
+    this.#set('visorEpigrafe', m.imagen.epigrafe);
+    this.#set('visorHint', puntos.length ? t.puntosHint : '');
+    this.#punto = -1;
+    this.#set('puntoNum', '');
+    this.#set('puntoTit', '');
+    this.#set('puntoTxt', '');
+    this.#visorAbierto = true;
+    visor.hidden = false;
+    gsap.fromTo(visor, { opacity: 0 }, { opacity: 1, duration: MOTION.dur.escena, ease: MOTION.ease.sale });
+  }
+
+  /** @param {boolean} [immediate] */
+  #cerrarVisor(immediate = false) {
+    const visor = this.el.querySelector('.mit__visor');
+    this.#visorAbierto = false;
+    gsap.killTweensOf(visor);
+    if (immediate) {
+      visor.hidden = true;
+      return;
+    }
+    gsap.to(visor, {
+      opacity: 0,
+      duration: MOTION.dur.paso,
+      ease: MOTION.ease.sale,
+      onComplete: () => {
+        visor.hidden = true;
+      },
+    });
+  }
+
+  /** @param {number} i */
+  #elegirPunto(i) {
+    const puntos = (this.#mito?.imagen?.puntos ?? []).filter((p) => p.x != null && p.y != null);
+    const p = puntos[i];
+    if (!p) return;
+    this.#punto = i;
+    this.#set('visorHint', '');
+    this.#set('puntoNum', String(i + 1).padStart(2, '0'));
+    this.#set('puntoTit', p.titulo);
+    this.#set('puntoTxt', p.texto);
+    for (const b of this.el.querySelectorAll('.mit__pt')) b.dataset.on = String(Number(b.dataset.index) === i);
+    gsap.fromTo(
+      this.el.querySelector('.mit__punto'),
+      { opacity: 0.2, y: 8 },
+      { opacity: 1, y: 0, duration: MOTION.dur.paso, ease: MOTION.ease.sale, overwrite: true },
+    );
   }
 
   #revelar() {

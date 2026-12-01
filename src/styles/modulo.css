@@ -3840,6 +3840,259 @@
   object-fit: cover;
 }
 
+.mit__fondo { display: none; }
+
+/* --- foto en banda (Eje 3) -------------------------------------------------
+   Los documentos vienen en cualquier proporción: la banda tiene alto fijo, la
+   imagen entra entera y centrada, y los costados se llenan con la misma
+   imagen desenfocada y oscurecida. */
+.mit[data-foto-layout='banda'] .mit__card[data-foto='true'] {
+  padding-right: 0;
+}
+
+.mit[data-foto-layout='banda'] .mit__figura {
+  position: relative;
+  top: auto;
+  right: auto;
+  width: 100%;
+  margin: 22px 0 6px;
+}
+
+.mit[data-foto-layout='banda'] .mit__foto {
+  aspect-ratio: auto;
+  height: 320px;
+  background: #000;
+}
+
+.mit[data-foto-layout='banda'] .mit__fondo {
+  display: block;
+  position: absolute;
+  inset: -40px;
+  background-size: cover;
+  background-position: center;
+  filter: blur(28px) brightness(0.45) saturate(0.8);
+}
+
+.mit[data-foto-layout='banda'] .mit__foto img {
+  object-fit: contain;
+}
+
+.mit[data-foto-layout='banda'] .mit__figura figcaption {
+  margin-top: 10px;
+}
+
+/* --- foto al lado (Eje 3) --------------------------------------------------
+   La imagen entera, con alto fijo: las verticales y las cuadradas (la
+   mayoría) se ven grandes; las horizontales se achican hasta el ancho máximo. */
+.mit[data-foto-layout='lado'] .mit__card[data-foto='true'] {
+  padding-right: 0;
+}
+
+.mit__cuerpo {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 28px;
+}
+
+.mit__texto { flex: 1; min-width: 0; }
+.mit__texto .mit__bloques { margin-top: 0; }
+
+.mit[data-foto-layout='lado'] .mit__figura {
+  position: static;
+  flex: none;
+  display: table;
+  width: auto;
+  max-width: 46%;
+}
+
+.mit[data-foto-layout='lado'] .mit__figura[hidden] { display: none; }
+
+.mit[data-foto-layout='lado'] .mit__foto {
+  aspect-ratio: auto;
+  height: 460px;
+}
+
+.mit[data-foto-layout='lado'] .mit__foto img {
+  position: static;
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.mit[data-foto-layout='lado'] .mit__figura figcaption {
+  display: table-caption;
+  caption-side: bottom;
+}
+
+.mit[data-foto-layout='lado'] .mit__figura[data-pendiente='true'] .mit__foto {
+  width: 368px;
+}
+
+/* --- botón ampliar y visor a pantalla completa (Eje 3) -------------------- */
+.mit__ampliar {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  font-family: var(--font-label);
+  font-size: 16px;
+  letter-spacing: calc(0.14em * var(--label-track));
+  text-transform: uppercase;
+  color: var(--accent);
+  background: rgba(6, 9, 12, 0.82);
+  border: 1px solid var(--accent-dim);
+}
+
+.mit__ampliar[hidden] { display: none; }
+.mit__ampliar svg { width: 20px; height: 20px; }
+
+.mit[data-foto-layout='lado'] .mit__foto { position: relative; }
+
+/* Ocupa toda la zona de contenido (la columna del marcador queda libre) y se
+   estira hacia arriba y abajo hasta los márgenes del lienzo. */
+.mit__visor {
+  position: absolute;
+  top: -110px;
+  bottom: -60px;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 40px;
+  padding: 24px 0;
+  background: rgba(5, 7, 9, 0.97);
+}
+
+.mit__visor[hidden] { display: none; }
+
+.mit__visorimg {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+}
+
+.mit__lienzo {
+  position: relative;
+  display: inline-block;
+}
+
+.mit__lienzo img {
+  display: block;
+  max-width: 100%;
+  max-height: 960px;
+  max-height: calc(1080px - 132px - 72px + 170px - 48px);
+  width: auto;
+  height: auto;
+}
+
+.mit__pt {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  translate: -50% -50%;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  background: rgba(6, 9, 12, 0.7);
+  color: var(--accent);
+  font-family: var(--font-label);
+  font-size: 22px;
+  font-weight: 600;
+  box-shadow: 0 0 0 6px rgba(0, 229, 255, 0.12);
+  transition: background var(--dur-base) var(--ease-out), color var(--dur-base) var(--ease-out);
+}
+
+.mit__pt[data-on='true'] {
+  background: var(--accent);
+  color: #05070a;
+}
+
+.mit__visorpanel {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  align-self: center;
+}
+
+.mit__visorepi {
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.4;
+  color: var(--ink-300);
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--ink-600);
+}
+
+.mit__visorhint {
+  font-family: var(--font-label);
+  font-size: 18px;
+  letter-spacing: calc(0.12em * var(--label-track));
+  text-transform: uppercase;
+  color: var(--ink-400);
+}
+
+.mit__puntonum {
+  font-family: var(--font-label);
+  font-size: 20px;
+  color: var(--accent);
+}
+
+.mit__puntotit {
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.mit__puntotxt {
+  margin-top: 14px;
+  font-size: 23px;
+  font-weight: 300;
+  line-height: 1.45;
+  color: var(--ink-100);
+}
+
+.mit__cerrar {
+  align-self: flex-start;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mit__cerrar svg { width: 22px; height: 22px; }
+
+/* Foto prevista que todavía no llegó: recuadro rayado con el aviso. */
+.mit__pendiente { display: none; }
+
+.mit__figura[data-pendiente='true'] .mit__foto {
+  border: 1px dashed var(--ink-500);
+  background: repeating-linear-gradient(
+    45deg,
+    transparent 0 12px,
+    rgba(107, 123, 135, 0.05) 12px 13px
+  );
+}
+
+.mit__figura[data-pendiente='true'] .mit__pendiente {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-label);
+  font-size: 18px;
+  letter-spacing: calc(0.14em * var(--label-track));
+  text-transform: uppercase;
+  color: var(--ink-500);
+}
+
 .mit__figura figcaption {
   margin-top: 12px;
   font-size: 18px;

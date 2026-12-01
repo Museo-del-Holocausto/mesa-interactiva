@@ -66,3 +66,9 @@ Casos en los que aplicar el texto literal de las sugerencias (Docs, 23/10 al 1/1
 - Pedido: Bruno (23/10) recuperó la pregunta 6 (que habíamos sacado a pedido de Fede) y cambió la opción «Compartirlo para mostrar lo absurdo que es» por «Compartirlo y hacerlo circular».
 - Problema: la aclaración sigue diciendo «Compartir un mito para burlarse de él lo hace circular igual», que hablaba de la opción vieja.
 - Qué se hizo: nueva aclaración, redactada por nosotros: «Hacerlo circular, aunque sea para comentarlo, lo mantiene vivo.»
+
+**14. Imágenes del Eje 3: se reemplazan las generadas con IA por documentos de época**
+- Pedido: Fede (16/9) pidió sumar imágenes al eje. El documento del módulo traía ilustraciones generadas con IA (caricaturas inventadas, carteles y textos ficticios, anacronismos).
+- Problema: en un museo del Holocausto, imágenes que parecen históricas y no lo son reproducen los estereotipos que el eje desarma y dan argumentos al negacionismo.
+- Qué se hizo: cada mito tiene un documento real con fecha y fuente (Arco de Tito; Doré, 1856; Crónica de Núremberg, 1493, dos grabados; registro del Exchequer, 1233; Le Rire, 1898; Marr, 1879; Protocolos, edición de 1912; Le Petit Journal, 1895). Botón «Ampliar» con puntos tocables que explican la imagen.
+- Redacción nuestra, a validar por Bruno: epígrafes y textos de los 34 puntos.

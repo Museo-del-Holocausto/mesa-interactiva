@@ -8,7 +8,10 @@
     "of": "de",
     "pending": "Este mito todavía no tiene texto. El equipo de contenido lo está escribiendo.",
     "imagePending": "Imagen pendiente",
-    "creditPending": "Fuente y crédito a definir"
+    "creditPending": "Fuente y crédito a definir",
+    "expand": "Ampliar",
+    "close": "Cerrar",
+    "puntosHint": "Tocá los puntos o girá el marcador para recorrer la imagen"
   },
   "categorias": {
     "pre": "Religioso precristiano",
@@ -52,7 +55,37 @@
       "origen": "En la Antigüedad grecorromana, algunas costumbres judías —como el monoteísmo, las leyes alimentarias o la circuncisión— fueron vistas como extrañas.",
       "construccion": "Esa diferencia fue usada para acusar a los judíos de aislarse o de rechazar a los demás.",
       "clave": "La diferencia cultural fue transformada en sospecha.",
-      "eje": "Siglo I"
+      "eje": "Siglo I",
+      "imagen": {
+        "src": "images/mitos/mesa/1-arco-tito.jpg",
+        "epigrafe": "Relieve del Arco de Tito, Roma, hacia el año 81: soldados romanos llevan los objetos saqueados del Templo de Jerusalén.",
+        "puntos": [
+          {
+            "x": 0.335,
+            "y": 0.21,
+            "titulo": "El candelabro",
+            "texto": "La menorá de siete brazos del Templo de Jerusalén, llevada a Roma como botín después de que las legiones destruyeron la ciudad en el año 70."
+          },
+          {
+            "x": 0.45,
+            "y": 0.58,
+            "titulo": "Los portadores",
+            "texto": "Soldados romanos coronados de laurel cargan los objetos sagrados en el desfile triunfal de Tito por las calles de Roma."
+          },
+          {
+            "x": 0.79,
+            "y": 0.33,
+            "titulo": "Las trompetas",
+            "texto": "A la derecha se ven las trompetas de plata cruzadas sobre la mesa de los panes del Templo. Roma exhibía los objetos del culto judío como trofeos de guerra."
+          },
+          {
+            "x": 0.89,
+            "y": 0.62,
+            "titulo": "Por qué está acá",
+            "texto": "El relieve no es una caricatura: muestra cómo Roma celebró la derrota de Judea. Es el contexto en el que circulaban las acusaciones contra los judíos en el mundo grecorromano."
+          }
+        ]
+      }
     },
     {
       "y": 380,
@@ -62,7 +95,31 @@
       "origen": "Durante siglos se enseñó que los judíos habían matado a Jesús y, por eso, eran colectivamente culpables de su muerte: es lo que se llamó la acusación de deicidio. Hoy las principales Iglesias cristianas rechazan esa idea. Históricamente, Jesús murió ejecutado por la autoridad romana. La Iglesia Católica, en el siglo XX, señaló que no puede atribuirse responsabilidad colectiva a los judíos de entonces ni, mucho menos, a los judíos posteriores.",
       "construccion": "El mito convirtió a los judíos en enemigos religiosos y alimentó siglos de persecución.",
       "clave": "Una acusación religiosa colectiva justificó exclusión y violencia.",
-      "eje": "Siglo IV"
+      "eje": "Siglo IV",
+      "imagen": {
+        "src": "images/mitos/mesa/2-dore.jpg",
+        "epigrafe": "Gustave Doré, «El judío errante», 1856. Según la leyenda, un judío fue condenado a vagar hasta el fin de los tiempos por burlarse de Jesús.",
+        "puntos": [
+          {
+            "x": 0.55,
+            "y": 0.6,
+            "titulo": "El caminante",
+            "texto": "Según una leyenda medieval, un judío se burló de Jesús camino a la crucifixión y fue condenado a vagar sin descanso hasta el fin de los tiempos."
+          },
+          {
+            "x": 0.17,
+            "y": 0.27,
+            "titulo": "El crucifijo",
+            "texto": "Cada cruz del camino le recuerda su culpa. La leyenda ata a un pueblo entero a la muerte de Jesús."
+          },
+          {
+            "x": 0.72,
+            "y": 0.1,
+            "titulo": "La tormenta",
+            "texto": "Doré dramatiza el castigo con lluvia y oscuridad. En 1856 la leyenda ya era un tema popular del arte europeo, y «el judío errante» se usaba como nombre para todos los judíos."
+          }
+        ]
+      }
     },
     {
       "y": 1144,
@@ -72,7 +129,37 @@
       "origen": "En la Edad Media surgió el mito del crimen ritual: la falsa acusación de que los judíos asesinaban niños cristianos para usar su sangre en ceremonias.",
       "construccion": "Fue una de las mentiras más peligrosas y provocó ataques, juicios y matanzas.",
       "clave": "Una mentira religiosa podía convertirse en violencia real.",
-      "eje": "1144"
+      "eje": "1144",
+      "imagen": {
+        "src": "images/mitos/mesa/3-simon-trento.jpg",
+        "epigrafe": "Simón de Trento en la Crónica de Núremberg, 1493: representación inventada de un supuesto asesinato ritual. Fue uno de los libros impresos más difundidos de su época.",
+        "puntos": [
+          {
+            "x": 0.5,
+            "y": 0.38,
+            "titulo": "El niño",
+            "texto": "Simón, un niño de unos dos años, desapareció en Trento en 1475. Los judíos de la ciudad fueron acusados, torturados hasta confesar y ejecutados. En 1965 la Iglesia católica suprimió su culto como santo."
+          },
+          {
+            "x": 0.368,
+            "y": 0.226,
+            "titulo": "Los nombres",
+            "texto": "El grabado escribe nombres judíos sobre los personajes, como si fuera un registro de lo ocurrido. Es una escena inventada."
+          },
+          {
+            "x": 0.133,
+            "y": 0.449,
+            "titulo": "Las marcas amarillas",
+            "texto": "Los círculos amarillos cosidos a la ropa eran la marca que muchas ciudades europeas obligaban a llevar a los judíos para identificarlos."
+          },
+          {
+            "x": 0.517,
+            "y": 0.697,
+            "titulo": "El recipiente",
+            "texto": "La vasija para recoger sangre es el centro de la acusación: un supuesto uso ritual de sangre que nunca existió en el judaísmo, que prohíbe consumir sangre."
+          }
+        ]
+      }
     },
     {
       "y": 1250,
@@ -82,7 +169,43 @@
       "origen": "Como muchas profesiones les estaban prohibidas, algunos judíos fueron empujados a actividades como el préstamo o el comercio.",
       "construccion": "Con el tiempo, esa situación impuesta fue deformada en el estereotipo del judío codicioso o dueño del dinero.",
       "clave": "Una restricción social fue convertida en prejuicio económico.",
-      "eje": "Siglo XIII"
+      "eje": "Siglo XIII",
+      "imagen": {
+        "src": "images/mitos/mesa/4-exchequer-1233.jpg",
+        "epigrafe": "Caricatura en el margen de un registro de impuestos de la Corona inglesa, 1233. Es la más antigua que se conoce contra los judíos.",
+        "puntos": [
+          {
+            "x": 0.455,
+            "y": 0.16,
+            "titulo": "Isaac de Norwich",
+            "texto": "Uno de los prestamistas más ricos de Inglaterra, dibujado con corona y tres caras."
+          },
+          {
+            "x": 0.275,
+            "y": 0.5,
+            "titulo": "Mosse Mokke",
+            "texto": "Cobrador de deudas de Isaac, reconocible por su sombrero en punta. Fue ejecutado en 1240, acusado de recortar monedas."
+          },
+          {
+            "x": 0.52,
+            "y": 0.55,
+            "titulo": "Avegaye",
+            "texto": "La esposa de Mosse aparece a su lado: la sospecha alcanza a la familia entera."
+          },
+          {
+            "x": 0.77,
+            "y": 0.55,
+            "titulo": "Los demonios",
+            "texto": "Demonios con cuernos rodean y tocan a los judíos. El préstamo de dinero queda asociado al diablo."
+          },
+          {
+            "x": 0.13,
+            "y": 0.7,
+            "titulo": "El documento",
+            "texto": "El dibujo está en el margen de un registro de impuestos de la Corona inglesa, que cobraba tributos especiales a los judíos. Lo hizo un empleado del propio tesoro real."
+          }
+        ]
+      }
     },
     {
       "y": 1349,
@@ -92,7 +215,31 @@
       "origen": "Durante epidemias y crisis, especialmente en la Edad Media, se acusó falsamente a los judíos de provocar enfermedades o contaminar el agua.",
       "construccion": "El mito los convirtió en chivos expiatorios frente al miedo colectivo.",
       "clave": "Cuando una sociedad no entendía una crisis, buscaba culpables.",
-      "eje": "1348"
+      "eje": "1348",
+      "imagen": {
+        "src": "images/mitos/mesa/5-peste-1349.jpg",
+        "epigrafe": "Quema de judíos durante la peste negra, en la Crónica de Núremberg, 1493.",
+        "puntos": [
+          {
+            "x": 0.54,
+            "y": 0.63,
+            "titulo": "Los sombreros",
+            "texto": "Los sombreros en punta identifican a las víctimas como judíos: en muchas ciudades europeas se los obligaba a llevar marcas visibles."
+          },
+          {
+            "x": 0.3,
+            "y": 0.2,
+            "titulo": "La hoguera",
+            "texto": "Durante la peste negra, entre 1348 y 1351, comunidades enteras fueron quemadas, acusadas de envenenar pozos. Según las crónicas, en Estrasburgo fueron asesinados cerca de 2.000 judíos en un solo día de febrero de 1349."
+          },
+          {
+            "x": 0.83,
+            "y": 0.25,
+            "titulo": "La leña",
+            "texto": "Un hombre trae más leña. El grabado es de 1493: casi 150 años después, la matanza se contaba como un hecho más de la historia, sin cuestionarla."
+          }
+        ]
+      }
     },
     {
       "y": 1600,
@@ -102,7 +249,43 @@
       "origen": "Las restricciones legales y la imagen negativa vinculada a la usura dieron origen a esta acusación.",
       "construccion": "En cada crisis económica se acusó a los judíos de manipulación financiera. La literatura, el arte, el teatro y más tarde el cine los retrataron como astutos, engañosos y estafadores. La figura de la familia Rothschild, importantes banqueros, se convirtió en un símbolo de esta acusación.",
       "clave": "El estereotipo persiste hoy en teorías que presentan a los judíos como controladores financieros y mediáticos.",
-      "eje": "Siglos XVI–XIX"
+      "eje": "Siglos XVI–XIX",
+      "imagen": {
+        "src": "images/mitos/mesa/6-rothschild-1898.jpg",
+        "epigrafe": "Charles Léandre, tapa de la revista francesa Le Rire, 16 de abril de 1898: caricatura de un Rothschild que aferra el mundo.",
+        "puntos": [
+          {
+            "x": 0.62,
+            "y": 0.84,
+            "titulo": "Las manos",
+            "texto": "Manos como garras se cierran sobre el globo terrestre: la idea de que un banquero judío es dueño del mundo."
+          },
+          {
+            "x": 0.51,
+            "y": 0.27,
+            "titulo": "La corona",
+            "texto": "Sobre la corona, un becerro de oro: el ídolo bíblico, usado como símbolo de la adoración del dinero."
+          },
+          {
+            "x": 0.8,
+            "y": 0.43,
+            "titulo": "La aureola",
+            "texto": "La inscripción dice «Dieu protège Israël» («Dios protege a Israel»). La caricatura junta religión, dinero y poder mundial en una sola figura."
+          },
+          {
+            "x": 0.52,
+            "y": 0.56,
+            "titulo": "El rostro",
+            "texto": "Los rasgos exagerados siguen el repertorio de la caricatura antisemita de la época. Representa a un miembro de la familia Rothschild, banqueros, convertida en símbolo de un supuesto poder financiero judío."
+          },
+          {
+            "x": 0.17,
+            "y": 0.035,
+            "titulo": "La fecha",
+            "texto": "Abril de 1898, en pleno caso Dreyfus, cuando Francia vivía una ola de antisemitismo."
+          }
+        ]
+      }
     },
     {
       "y": 1890,
@@ -112,7 +295,37 @@
       "origen": "Una característica del antisemitismo es su capacidad de adaptarse. A fines del siglo XIX, con la emergencia del darwinismo social y teorías pseudocientíficas, se estableció una jerarquía racial, en la que los judíos eran considerados inferiores. Hoy en día, la idea de razas está rechazada por la totalidad de la comunidad científica.",
       "construccion": "A los judíos se los acusó, de forma contradictoria, de ser capitalistas y comunistas, ricos y revolucionarios, poderosos y peligrosos. Esa flexibilidad permitió usar el antisemitismo como explicación falsa para casi cualquier crisis.",
       "clave": "El antisemitismo no busca la verdad: necesita un enemigo.",
-      "eje": "Siglo XIX"
+      "eje": "Siglo XIX",
+      "imagen": {
+        "src": "images/mitos/mesa/7-marr-1879.jpg",
+        "epigrafe": "Wilhelm Marr, «La victoria del judaísmo sobre el germanismo», Berna, 1879. Portada del libro.",
+        "puntos": [
+          {
+            "x": 0.5,
+            "y": 0.19,
+            "titulo": "El título",
+            "texto": "«La victoria del judaísmo sobre el germanismo» presenta a los judíos como un pueblo enemigo que ya había ganado, y a los alemanes como sus víctimas."
+          },
+          {
+            "x": 0.5,
+            "y": 0.46,
+            "titulo": "El subtítulo",
+            "texto": "«Considerada desde un punto de vista no confesional»: Marr aclara que no habla de religión. El problema ya no es la fe sino un supuesto origen. Es el paso al antisemitismo racial."
+          },
+          {
+            "x": 0.74,
+            "y": 0.635,
+            "titulo": "«Vae victis!»",
+            "texto": "«¡Ay de los vencidos!»: la frase pone a los alemanes en el lugar de un pueblo derrotado por una minoría que era alrededor del 1% de la población."
+          },
+          {
+            "x": 0.47,
+            "y": 0.585,
+            "titulo": "El autor",
+            "texto": "Wilhelm Marr difundió el término «antisemitismo» y ese mismo año fundó la Liga Antisemita. El libro tuvo doce ediciones en su primer año."
+          }
+        ]
+      }
     },
     {
       "y": 1903,
@@ -122,7 +335,43 @@
       "origen": "En la modernidad, los viejos prejuicios se transformaron en teorías conspirativas.",
       "construccion": "Se empezó a presentar a los judíos como una fuerza secreta capaz de controlar gobiernos, bancos, revoluciones, guerras o medios de comunicación.",
       "clave": "La conspiración judía mundial es un mito moderno basado en prejuicios antiguos.",
-      "eje": "1903"
+      "eje": "1903",
+      "imagen": {
+        "src": "images/mitos/mesa/8-protocolos.jpg",
+        "epigrafe": "Portada interior de «Los protocolos de los sabios de Sion» en la edición de Sergei Nilus, Rusia, 1912. El texto es una falsificación.",
+        "puntos": [
+          {
+            "x": 0.533,
+            "y": 0.107,
+            "titulo": "«Con este signo vencerás»",
+            "texto": "La cruz ortodoxa corona la página. Sergei Nilus, un místico religioso ruso, publicó los Protocolos dentro de un libro sobre la llegada del Anticristo."
+          },
+          {
+            "x": 0.83,
+            "y": 0.37,
+            "titulo": "«Sello del Anticristo»",
+            "texto": "La estrella de David aparece rotulada como marca del Anticristo, igual que el pentagrama de la izquierda. Un símbolo judío convertido en señal del mal."
+          },
+          {
+            "x": 0.49,
+            "y": 0.37,
+            "titulo": "El Anticristo",
+            "texto": "Entronizado sobre un carro tirado por esfinges. La edición presenta un supuesto complot judío como anuncio del fin del mundo."
+          },
+          {
+            "x": 0.16,
+            "y": 0.845,
+            "titulo": "«Misterio de la iniquidad»",
+            "texto": "Una frase de la Biblia (Segunda carta a los Tesalonicenses), mezclada con símbolos del tarot y la cábala, para darle a un documento falso un tono de profecía."
+          },
+          {
+            "x": 0.85,
+            "y": 0.955,
+            "titulo": "La falsificación",
+            "texto": "Impreso en 1912 en la imprenta del monasterio de la Trinidad y San Sergio, cerca de Moscú. En 1921 el diario The Times demostró que el texto copiaba un panfleto francés de 1864 que no hablaba de los judíos, y en 1935 un tribunal suizo lo declaró una falsificación."
+          }
+        ]
+      }
     },
     {
       "y": 2024,
@@ -132,12 +381,44 @@
       "eje": "Hoy",
       "origen": "Desde hace siglos se acusó a los judíos de no ser plenamente leales al país donde vivían. En la actualidad, este prejuicio reaparece cuando se supone que toda persona judía responde políticamente al Estado de Israel.",
       "construccion": "Este mito pone en duda la pertenencia de los judíos a la nación en la que viven, los convierte en sospechosos permanentes y favorece la discriminación. También aparece cuando se responsabiliza colectivamente a los judíos por decisiones del Estado de Israel.",
-      "clave": "Criticar políticas de un Estado es legítimo. Atribuir esas decisiones a todos los judíos o sospechar de su lealtad por su identidad es una forma de antisemitismo."
+      "clave": "Criticar políticas de un Estado es legítimo. Atribuir esas decisiones a todos los judíos o sospechar de su lealtad por su identidad es una forma de antisemitismo.",
+      "imagen": {
+        "src": "images/mitos/mesa/9-dreyfus-1895.jpg",
+        "epigrafe": "«El traidor»: tapa de Le Petit Journal, 13 de enero de 1895, sobre la degradación de Alfred Dreyfus, oficial judío acusado falsamente de espionaje.",
+        "puntos": [
+          {
+            "x": 0.66,
+            "y": 0.66,
+            "titulo": "La espada rota",
+            "texto": "En la ceremonia del 5 de enero de 1895, en la Escuela Militar de París, un oficial le quiebra el sable a Dreyfus frente a la tropa."
+          },
+          {
+            "x": 0.47,
+            "y": 0.875,
+            "titulo": "Las insignias",
+            "texto": "En el suelo, los galones y botones arrancados del uniforme. El título, «El traidor», da por cierta una culpa que era falsa."
+          },
+          {
+            "x": 0.33,
+            "y": 0.6,
+            "titulo": "El capitán",
+            "texto": "Alfred Dreyfus, oficial judío del ejército francés, fue condenado por espionaje a favor de Alemania con pruebas fabricadas. Fue rehabilitado en 1906."
+          },
+          {
+            "x": 0.22,
+            "y": 0.5,
+            "titulo": "La tropa",
+            "texto": "Los soldados formados presencian la degradación. Afuera, la multitud gritaba «¡Muerte a los judíos!»: la sospecha sobre un oficial judío se volvió una acusación contra todos."
+          }
+        ]
+      }
     }
   ],
   "closing": {
     "label": "Para cerrar",
     "text": "Los mitos antisemitas no son simples errores del pasado.",
     "sub": "Son relatos falsos que construyen miedo, odio y deshumanización. A lo largo de la historia, estas acusaciones prepararon el camino para la exclusión, la violencia y, finalmente, el Holocausto."
-  }
+  },
+  "fotoLayout": "lado",
+  "visor": true
 }
