@@ -167,7 +167,14 @@
       "caso": "Bahía Blanca, diciembre de 2025. Un usuario de redes sociales publicó mensajes antisemitas, entre ellos: «Los judíos no son bienvenidos, van a tener paredón de fusilamiento y no van a tener Muro de los Lamentos». La Policía Federal identificó y detuvo a un sospechoso de 42 años, investigado por intimidación pública.",
       "imagen": {
         "src": "images/escalada/mesa/7-amenaza.jpg",
-        "epigrafe": "Detención del sospechoso por la Policía Federal Argentina.",
+        "cita": [
+          {
+            "texto": "«Los judíos no son bienvenidos, van a tener paredón de fusilamiento».",
+            "fuente": "Redes sociales · Bahía Blanca, diciembre de 2025",
+            "qr": ""
+          }
+        ],
+        "epigrafe": "La Policía Federal detuvo al sospechoso de publicar las amenazas.",
         "puntos": []
       }
     },
@@ -183,7 +190,14 @@
       "caso": "Filadelfia, Estados Unidos, 2017. Más de 100 lápidas fueron encontradas derribadas o dañadas en el cementerio judío Mount Carmel. Familias que acudieron a visitar las tumbas de sus seres queridos descubrieron los destrozos. El motivo específico del vandalismo no había sido establecido al momento de las primeras investigaciones.",
       "imagen": {
         "src": "images/escalada/mesa/8-agresion.jpg",
-        "epigrafe": "Cementerio judío Mount Carmel, Filadelfia, 2017.",
+        "cita": [
+          {
+            "texto": "«Vandalizan lápidas en un cementerio judío de Filadelfia».",
+            "fuente": "NPR · 27 de febrero de 2017",
+            "qr": ""
+          }
+        ],
+        "epigrafe": "Lápidas derribadas en el cementerio judío Mount Carmel, Filadelfia, febrero de 2017 (titular traducido).",
         "puntos": []
       }
     },
@@ -199,7 +213,14 @@
       "caso": "Majachkalá, Rusia, 29 de octubre de 2023. Una multitud irrumpió en el aeropuerto de Majachkalá, capital de la república rusa de Daguestán, después de que circularan mensajes en redes sociales anunciando la llegada de un avión procedente de Tel Aviv. Los manifestantes buscaban pasajeros israelíes y judíos. Algunos ingresaron a la pista, rodearon aeronaves y exigieron identificar a las personas que llegaban. El aeropuerto tuvo que suspender temporalmente sus operaciones.",
       "imagen": {
         "src": "images/escalada/mesa/9-organizada.jpg",
-        "epigrafe": "Aeropuerto de Majachkalá, Daguestán, 29 de octubre de 2023: la multitud rodea un avión en la pista.",
+        "cita": [
+          {
+            "texto": "«¡Todos al aeropuerto!».",
+            "fuente": "Canal de Telegram · 29 de octubre de 2023, 19:01",
+            "qr": ""
+          }
+        ],
+        "epigrafe": "El mensaje que convocó a la multitud, según The Independent. La foto muestra el avión rodeado en la pista de Majachkalá esa noche.",
         "puntos": []
       }
     },

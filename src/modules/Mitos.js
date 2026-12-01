@@ -359,11 +359,15 @@ export class Mitos {
       figura.hidden = false;
       figura.dataset.pendiente = 'false';
       img.hidden = true;
-      figura.querySelector('.mit__ampliar').hidden = true;
+      figura.querySelector('.mit__ampliar').hidden = !src || !this.#data.visor;
       figura.querySelector('.mit__fondo').style.backgroundImage = 'none';
       cita.dataset.n = String(citas.length);
+      cita.dataset.foto = String(Boolean(src));
+      // Con foto: la imagen arriba, como en una ficha; «Ampliar» la abre en el visor.
+      const fotoCita = src ? `<div class="mit__citafoto" style="background-image:url('${fotoDe(src)}')"></div>` : '';
+      if (src) img.src = fotoDe(src);
       cita.style.setProperty('--c', `var(--${m.cat})`);
-      cita.innerHTML = citas
+      cita.innerHTML = fotoCita + citas
         .map(
           (c) =>
             `<div class="mit__citaitem"><p class="mit__citatxt">${c.texto}</p><div class="mit__citapie"><p class="mit__citafuente">${c.fuente}</p>${

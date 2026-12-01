@@ -6413,3 +6413,19 @@
   color: var(--ink-400);
 }
 .mit__cita[data-n='2'] .mit__qrcod { width: 68px; height: 68px; }
+
+/* Cita con foto (niveles 7 a 9): la foto ocupa la franja de arriba. */
+.mit__cita[data-foto='true'] { justify-content: flex-end; padding-top: 0; gap: 22px; }
+.mit__cita[data-foto='true']::before { display: none; }
+.mit__citafoto {
+  flex: 1;
+  min-height: 0;
+  margin: 0 -56px 4px -60px;
+  background-size: cover;
+  background-position: center;
+}
+.mit__cita[data-foto='true'] .mit__citatxt { font-size: 30px; }
+.mit__figura[data-cita='true'] .mit__ampliar { z-index: 2; }
+.mit__cita { width: 560px; padding-right: 44px; padding-left: 48px; }
+.mit__citafoto { margin: 0 -44px 4px -48px; }
+.mit__figura[data-cita='true'] .mit__ampliar { top: 14px; bottom: auto; }

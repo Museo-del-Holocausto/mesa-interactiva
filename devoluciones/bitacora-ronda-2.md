@@ -134,3 +134,8 @@ Devoluciones de Fede (23/10 y 28/10) y de Bruno (28/10). En los rótulos de los 
 - Qué se hizo: en los niveles 2 a 6, la frase va escrita con la tipografía de la mesa, con la fuente y la fecha debajo; el medio queda en el epígrafe. El meme del nivel 4 no se muestra: se cita la mentira. En los niveles 4 y 5 el bloque «Ejemplo» repetía la misma frase que la cita, así que su información pasó al epígrafe. Las capturas originales quedan guardadas (no se publican). Esto deja sin efecto el recorte de la entrada 24.
 - Nivel 6: la cita es el título del comunicado oficial, traducido por nosotros.
 - Cada cita lleva un QR chico («Ver la nota original»). Por ahora apunta a web.archive.org en general; falta reemplazarlo por la copia archivada de cada nota.
+
+**28. Niveles 7, 8 y 9: foto con contexto**
+- Problema: las fotos sueltas no se entendían (un detenido, un cementerio, gente alrededor de un avión). Bruno no indicó de qué nota salía cada una.
+- Qué se hizo: misma ficha que las citas, con la foto arriba. Nivel 7: la frase de la amenaza, del texto de Bruno (falta identificar la nota de origen). Nivel 8: titular de NPR del 27/2/2017, traducido. Nivel 9: «¡Todos al aeropuerto!», el mensaje de Telegram que convocó a la multitud a las 19:01, según la reconstrucción de The Independent.
+- Pendiente: la nota de origen del nivel 7, y reemplazar la foto del cementerio por una del Servicio de Parques Nacionales de EE. UU. (NPS), que es de dominio público.
