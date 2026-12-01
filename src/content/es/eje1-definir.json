@@ -11,11 +11,11 @@
   "pantallas": [
     {
       "tipo": "elegir",
-      "titulo": "¿Qué es el antisemitismo?",
+      "titulo": "¿A través de qué te parece que se manifiesta?",
       "intro": [
-        "Prejuicio, discriminación, odio y hostilidad contra las personas judías o aquello que se presenta como «judío»."
+        "Es una forma de prejuicio, discriminación, hostilidad y odio dirigido contra las personas judías, las comunidades judías, el judaísmo o aquello que se imagina y se presenta como «judío»."
       ],
-      "consigna": "¿A través de qué te parece que se manifiesta?",
+      "consigna": "",
       "items": [
         "palabras",
         "imágenes",
@@ -57,15 +57,15 @@
       "permiteVacio": true,
       "titulo": "De una persona a todo un grupo",
       "intro": [
-        "El antisemitismo, como cualquier prejuicio, toma lo que hace una persona y lo atribuye a todos los judíos.",
+        "Como cualquier prejuicio, el antisemitismo toma lo que hace una persona y lo atribuye a todos los judíos.",
         "Estos son datos de una sola persona judía."
       ],
       "consigna": "¿Cuáles te dicen algo sobre el resto de los judíos?",
       "ayuda": "También podés confirmar sin marcar ninguno.",
       "items": [
-        "Juega al fútbol",
+        "Es maestra",
         "Vive en Rosario",
-        "Cometió una infracción",
+        "Es hincha de Boca",
         "Habla ídish",
         "Vota a la izquierda"
       ],
@@ -113,6 +113,6 @@
   "closing": {
     "label": "Para cerrar",
     "text": "El antisemitismo no describe a nadie.",
-    "sub": "Construye una imagen negativa de lo judío y la aplica a un grupo entero."
+    "sub": "Construye una imagen de lo judío, la aplica a un grupo entero cuando hace falta un culpable."
   }
 }
