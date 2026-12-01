@@ -72,3 +72,28 @@ Casos en los que aplicar el texto literal de las sugerencias (Docs, 23/10 al 1/1
 - Problema: en un museo del Holocausto, imágenes que parecen históricas y no lo son reproducen los estereotipos que el eje desarma y dan argumentos al negacionismo.
 - Qué se hizo: cada mito tiene un documento real con fecha y fuente (Arco de Tito; Doré, 1856; Crónica de Núremberg, 1493, dos grabados; registro del Exchequer, 1233; Le Rire, 1898; Marr, 1879; Protocolos, edición de 1912; Le Petit Journal, 1895). Botón «Ampliar» con puntos tocables que explican la imagen.
 - Redacción nuestra, a validar por Bruno: epígrafes y textos de los 34 puntos.
+
+## Eje 4 — El antisemitismo como política de Estado
+
+Todas las devoluciones son de Fede (23/10 y 28/10); el cambio de título lo propuso Prensa y Fede lo aceptó. Bruno no comentó este eje.
+
+**15. Leyes de Núremberg: la oración sobre la identidad**
+- Pedido: Fede (23/10) comentó «reemplazar esta oración por mischlinge» y después agregó el párrafo sobre «judío pleno» y «mischlinge», pero la oración original («La identidad de una persona dejó de depender de sus creencias…») quedó en el documento.
+- Qué se hizo: se reemplazó, como pide el comentario. Esa misma idea ya aparece en la nota de la etapa «Identificar» (parte 2) y en la pregunta 3 de la trivia, así que no se pierde.
+
+**16. Etapa nueva: la estrella amarilla**
+- Pedido: Fede (23/10) pidió sumarla antes de los guetos y escribió el texto.
+- Qué se hizo: se agregó como etapa 4, con la categoría nueva «Identificación». La línea pasa de cinco a seis etapas; el subtítulo del menú decía «Cinco tramos…» y ahora dice «Seis tramos, de la llegada de Hitler al poder en 1933 al exterminio» (redacción nuestra).
+- Nota para Bruno: en Alemania la estrella se impuso en septiembre de 1941; en la Polonia ocupada, desde noviembre de 1939 (brazalete con la estrella). El texto dice «bajo su dominio», así que 1939 es correcto, pero puede convenir aclararlo.
+
+**17. Etapa «Separar» pasa a «Segregar»: la trivia lo acompaña**
+- Pedido: Fede (28/10) cambió «Separar» por «Segregar» en la parte 2.
+- Qué se hizo: la pregunta 6 de la trivia decía «…restringir sus derechos, separarlo…»; ahora dice «segregarlo», para que coincida.
+
+**18. Parte 2: el título del módulo**
+- Pedido: Fede (28/10) cambió «Lo que el Estado fue prohibiendo» por «La radicalización hacia el genocidio».
+- Qué se hizo: es el título nuevo en el menú y en la pantalla. «Lo que el Estado fue prohibiendo» queda solo como rótulo de la pila de medidas, como figuraba en el documento.
+
+**19. Imágenes del Eje 4**
+- Pedido: Fede (17/9, comentario abierto) pidió sumar imágenes. El documento del módulo traía tres infografías generadas con IA; una copia una foto real (el boicot del 1 de abril de 1933).
+- Qué se hace: igual que en el Eje 3, un documento de época por etapa, con fuente y crédito, y puntos tocables. Mientras tanto la pantalla muestra «Imagen pendiente».

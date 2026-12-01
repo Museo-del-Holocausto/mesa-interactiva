@@ -121,8 +121,8 @@
       "id": "eje-4",
       "number": "04",
       "mode": "recorrer",
-      "title": "Políticas estatales antisemitas",
-      "subtitle": "Cuando la discriminación se convierte en ley: el ejemplo de la Alemania nazi.",
+      "title": "El antisemitismo como política de Estado",
+      "subtitle": "La Alemania nazi como paradigma.",
       "volume": "3 partes",
       "eyebrow": "Eje 4 · Políticas del Estado",
       "children": [
@@ -131,13 +131,13 @@
           "module": "eje-4-linea",
           "eyebrow": "Eje 4 · De la exclusión a la persecución",
           "title": "De la exclusión a la persecución",
-          "subtitle": "Cinco tramos, de las primeras exclusiones de 1933 al exterminio."
+          "subtitle": "Seis tramos, de la llegada de Hitler al poder en 1933 al exterminio."
         },
         {
           "id": "eje-4-recorrer",
           "module": "eje-4-recorrer",
-          "eyebrow": "Eje 4 · Lo que el Estado fue prohibiendo",
-          "title": "Lo que el Estado fue prohibiendo",
+          "eyebrow": "Eje 4 · La radicalización hacia el genocidio",
+          "title": "La radicalización hacia el genocidio",
           "subtitle": "Veinte medidas que se acumulan y nunca desaparecen."
         },
         {

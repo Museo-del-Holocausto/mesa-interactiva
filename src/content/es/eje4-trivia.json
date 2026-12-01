@@ -1,7 +1,7 @@
 {
   "id": "eje-4-trivia",
   "title": "Lo que acabás de ver",
-  "lead": "Seis preguntas sobre cómo un Estado convierte la discriminación en ley.",
+  "lead": "Cinco preguntas sobre cómo un Estado convierte la discriminación en ley.",
   "ui": {
     "start": "Empezar",
     "counter": "Pregunta {n} de {total}",
@@ -21,16 +21,6 @@
       "mensaje": "Leyes, decretos, reglamentos y decisiones administrativas convierten la discriminación en una práctica oficial."
     },
     {
-      "enunciado": "Durante siglos, a los judíos europeos se les prohibieron muchas profesiones. ¿Qué consecuencia tuvo?",
-      "opciones": [
-        { "k": "a", "label": "Quedaron confinados a unas pocas ocupaciones, que después se usaron como estereotipo." },
-        { "k": "b", "label": "Se dedicaron sobre todo a la agricultura." },
-        { "k": "c", "label": "Emigraron en su mayoría a otros continentes." }
-      ],
-      "correcta": "a",
-      "mensaje": "La sociedad creó la condición y después culpó al grupo por esa condición."
-    },
-    {
       "enunciado": "Las Leyes de Núremberg establecieron que ser judío dependía de:",
       "opciones": [
         { "k": "a", "label": "Las creencias religiosas de cada persona." },
@@ -42,7 +32,7 @@
       "mensaje": "La identidad de una persona dejó de depender de cómo se reconocía a sí misma: la determinó la burocracia racial del Estado."
     },
     {
-      "enunciado": "Después de la Noche de los Cristales Rotos, el gobierno alemán:",
+      "enunciado": "Después de la Noche de los Cristales Rotos, el gobierno nazi:",
       "opciones": [
         { "k": "a", "label": "Indemnizó a los comercios destruidos." },
         { "k": "b", "label": "Le impuso a la comunidad judía una multa de mil millones de marcos." },
@@ -53,7 +43,7 @@
       "mensaje": "El Estado declaró que los judíos eran los culpables del ataque que había organizado, y les cobró el daño."
     },
     {
-      "enunciado": "¿Qué fue un gueto durante la ocupación nazi?",
+      "enunciado": "¿Qué fue un gueto durante la Segunda Guerra Mundial?",
       "opciones": [
         { "k": "a", "label": "Un barrio donde los judíos eligieron vivir juntos." },
         { "k": "b", "label": "Un lugar de encierro forzado, previo a las deportaciones." },
@@ -67,7 +57,7 @@
       "enunciado": "¿Cuál es el orden en que avanzaron estas políticas?",
       "opciones": [
         { "k": "a", "label": "Primero la violencia, después las leyes que la justificaron." },
-        { "k": "b", "label": "Identificar al grupo, restringir sus derechos, separarlo y después perseguirlo." },
+        { "k": "b", "label": "Identificar al grupo, restringir sus derechos, segregarlo y después perseguirlo." },
         { "k": "c", "label": "Todo empezó con la guerra, en 1939." }
       ],
       "correcta": "b",

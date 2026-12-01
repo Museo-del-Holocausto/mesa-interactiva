@@ -1,6 +1,6 @@
 {
   "id": "eje-4",
-  "title": "Cuando la discriminación se convierte en ley",
+  "title": "La radicalización hacia el genocidio",
   "lead": "Las políticas antisemitas de la Alemania nazi fueron medidas impulsadas, aprobadas y aplicadas con el objetivo de excluir, controlar y perseguir a las personas judías. A través del uso de las instituciones y los recursos del Estado convirtieron la discriminación en una práctica oficial.",
   "hint": "Girá el marcador para avanzar · Tocá para seguir",
   "stackLabel": "Lo que el Estado fue prohibiendo",
@@ -16,7 +16,7 @@
     {
       "id": "identificar",
       "title": "Identificar",
-      "desc": "Antes de excluir a un grupo hay que poder señalarlo. El Estado define quién entra en él y lo vuelve visible.",
+      "desc": "Antes de excluir a un grupo hay que poder señalarlo. El Estado define quién pertenece a él y lo vuelve visible.",
       "measures": [
         {
           "t": "Salir sin distintivo"
@@ -72,7 +72,7 @@
     },
     {
       "id": "separar",
-      "title": "Separar",
+      "title": "Segregar",
       "desc": "El grupo restringido se aparta del resto de la sociedad. La separación deja de ser social y pasa a ser jurídica.",
       "measures": [
         {
@@ -94,7 +94,7 @@
     },
     {
       "id": "facilitar",
-      "title": "Facilitar formas más extremas",
+      "title": "Formas más extremas",
       "desc": "Un grupo identificado, sin trabajo, sin propiedad y sin protección legal ya no necesita una ley nueva para ser deportado.",
       "measures": [
         {
