@@ -11,7 +11,8 @@
     "creditPending": "Fuente y crédito a definir",
     "expand": "Ampliar",
     "close": "Cerrar",
-    "puntosHint": ""
+    "puntosHint": "",
+    "qr": "Ver la nota original"
   },
   "categorias": {
     "pal": "Palabras",
@@ -66,7 +67,8 @@
         "cita": [
           {
             "texto": "«Le doy el aguinaldo a quien encuentre un judío pobre».",
-            "fuente": "Un profesor, en clase · Córdoba"
+            "fuente": "Un profesor, en clase · Córdoba",
+            "qr": ""
           }
         ],
         "epigrafe": "Comentarios antisemitas de un profesor en Córdoba. Fuente: Infobae."
@@ -85,7 +87,8 @@
         "cita": [
           {
             "texto": "«Hay que matar judíos».",
-            "fuente": "Partido de fútbol infantil · Liga LIDE"
+            "fuente": "Partido de fútbol infantil · Liga LIDE",
+            "qr": ""
           }
         ],
         "epigrafe": "El partido entre Hebraica y Mitre fue suspendido por los insultos (Infobae). En septiembre de 2025, alumnos de una escuela privada también fueron repudiados por cánticos antisemitas en su viaje de egresados (La Nación)."
@@ -104,7 +107,8 @@
         "cita": [
           {
             "texto": "«Los judíos crearon el coronavirus para enriquecerse vendiendo vacunas y controlar a la población mundial».",
-            "fuente": "Telegram y 4chan · marzo de 2020"
+            "fuente": "Telegram y 4chan · marzo de 2020",
+            "qr": ""
           }
         ],
         "epigrafe": "Ejemplo de mentira antisemita durante la pandemia de COVID-19. Difusión original identificada: Telegram y 4chan, entre el 22 y el 23 de marzo de 2020."
@@ -123,7 +127,8 @@
         "cita": [
           {
             "texto": "«Excepto judíos: ustedes no son bienvenidos».",
-            "fuente": "Instagram · septiembre de 2026"
+            "fuente": "Instagram · septiembre de 2026",
+            "qr": ""
           }
         ],
         "epigrafe": "Publicación de una deportista argentina."
@@ -143,7 +148,8 @@
         "cita": [
           {
             "texto": "«Acuerdo que pone fin a la discriminación contra estudiantes judíos en Lincoln Memorial University».",
-            "fuente": "Gobierno de Estados Unidos · 15 de septiembre de 2026"
+            "fuente": "Gobierno de Estados Unidos · 15 de septiembre de 2026",
+            "qr": ""
           }
         ],
         "epigrafe": "Comunicado de la Oficina de Derechos Civiles del Departamento de Salud y Servicios Humanos de los Estados Unidos (traducción)."

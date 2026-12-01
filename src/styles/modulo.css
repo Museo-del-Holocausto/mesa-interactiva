@@ -6389,3 +6389,27 @@
 }
 .mit[data-foto-layout='lado'] .mit__figura[data-cita='true'] { max-width: none; }
 .mit__figura[data-cita='true'] .mit__fondo { display: none; }
+
+/* QR a la nota original: chico, abajo a la derecha de la cita. */
+.mit__citapie { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.mit__qr { display: flex; align-items: center; gap: 12px; flex: none; }
+.mit__qrcod {
+  display: block;
+  width: 84px;
+  height: 84px;
+  padding: 6px;
+  background: var(--ink-100);
+  color: var(--ink-900);
+  border-radius: 6px;
+}
+.mit__qrcod svg { display: block; width: 100%; height: 100%; }
+.mit__qrtxt {
+  max-width: 9ch;
+  font-family: var(--font-label);
+  font-size: 13px;
+  line-height: 1.35;
+  letter-spacing: calc(0.16em * var(--label-track));
+  text-transform: uppercase;
+  color: var(--ink-400);
+}
+.mit__cita[data-n='2'] .mit__qrcod { width: 68px; height: 68px; }

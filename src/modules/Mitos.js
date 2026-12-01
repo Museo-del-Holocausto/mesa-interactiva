@@ -1,3 +1,4 @@
+import qrcode from 'qrcode-generator';
 import gsap from 'gsap';
 import { MOTION } from '@/config/motion.js';
 import { Rotary } from '@/core/Rotary.js';
@@ -27,6 +28,19 @@ const RAIL_BOTTOM = 0.84;
  * construyo el prejuicio e idea clave— y aparecen de a uno. Los tres juntos
  * son un parrafo largo, y un parrafo largo en una mesa no se lee.
  */
+/** QR en SVG, con los módulos en currentColor. */
+function qrSvg(url) {
+  const qr = qrcode(0, 'M');
+  qr.addData(url);
+  qr.make();
+  const n = qr.getModuleCount();
+  let d = '';
+  for (let r = 0; r < n; r += 1) {
+    for (let c = 0; c < n; c += 1) if (qr.isDark(r, c)) d += `M${c} ${r}h1v1h-1z`;
+  }
+  return `<svg viewBox="0 0 ${n} ${n}" shape-rendering="crispEdges" aria-hidden="true"><path d="${d}" fill="currentColor"/></svg>`;
+}
+
 export class Mitos {
   #data;
   #onExit;
@@ -329,6 +343,7 @@ export class Mitos {
    * @param {any} m @param {boolean} baja @param {boolean} immediate
    */
   #pintarFoto(m, baja, immediate) {
+    const t = this.#data.ui;
     const card = this.el.querySelector('.mit__card');
     const figura = this.el.querySelector('.mit__figura');
     const img = figura.querySelector('img');
@@ -351,7 +366,11 @@ export class Mitos {
       cita.innerHTML = citas
         .map(
           (c) =>
-            `<div class="mit__citaitem"><p class="mit__citatxt">${c.texto}</p><p class="mit__citafuente">${c.fuente}</p></div>`,
+            `<div class="mit__citaitem"><p class="mit__citatxt">${c.texto}</p><div class="mit__citapie"><p class="mit__citafuente">${c.fuente}</p>${
+              c.qr !== undefined
+                ? `<div class="mit__qr"><span class="mit__qrcod">${qrSvg(c.qr || 'https://web.archive.org/')}</span><span class="mit__qrtxt">${t.qr ?? ''}</span></div>`
+                : ''
+            }</div></div>`,
         )
         .join('');
       this.#set('epigrafe', m.imagen.epigrafe ?? '');
