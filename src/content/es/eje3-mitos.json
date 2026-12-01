@@ -118,7 +118,8 @@
             "titulo": "La tormenta",
             "texto": "Doré dramatiza el castigo con lluvia y oscuridad. En 1856 la leyenda ya era un tema popular del arte europeo, y «el judío errante» se usaba como nombre para todos los judíos."
           }
-        ]
+        ],
+        "ajuste": "contener"
       }
     },
     {
@@ -158,7 +159,8 @@
             "titulo": "El recipiente",
             "texto": "La vasija para recoger sangre es el centro de la acusación: un supuesto uso ritual de sangre que nunca existió en el judaísmo, que prohíbe consumir sangre."
           }
-        ]
+        ],
+        "ajuste": "contener"
       }
     },
     {
@@ -204,7 +206,8 @@
             "titulo": "El documento",
             "texto": "El dibujo está en el margen de un registro de impuestos de la Corona inglesa, que cobraba tributos especiales a los judíos. Lo hizo un empleado del propio tesoro real."
           }
-        ]
+        ],
+        "ajuste": "contener"
       }
     },
     {
@@ -238,7 +241,8 @@
             "titulo": "La leña",
             "texto": "Un hombre trae más leña. El grabado es de 1493: casi 150 años después, la matanza se contaba como un hecho más de la historia, sin cuestionarla."
           }
-        ]
+        ],
+        "ajuste": "contener"
       }
     },
     {
@@ -284,7 +288,8 @@
             "titulo": "La fecha",
             "texto": "Abril de 1898, en pleno caso Dreyfus, cuando Francia vivía una ola de antisemitismo."
           }
-        ]
+        ],
+        "ajuste": "contener"
       }
     },
     {
@@ -324,7 +329,8 @@
             "titulo": "El autor",
             "texto": "Wilhelm Marr difundió el término «antisemitismo» y ese mismo año fundó la Liga Antisemita. El libro tuvo doce ediciones en su primer año."
           }
-        ]
+        ],
+        "ajuste": "contener"
       }
     },
     {
@@ -370,7 +376,8 @@
             "titulo": "La falsificación",
             "texto": "Impreso en 1912 en la imprenta del monasterio de la Trinidad y San Sergio, cerca de Moscú. En 1921 el diario The Times demostró que el texto copiaba un panfleto francés de 1864 que no hablaba de los judíos, y en 1935 un tribunal suizo lo declaró una falsificación."
           }
-        ]
+        ],
+        "ajuste": "contener"
       }
     },
     {
@@ -410,7 +417,8 @@
             "titulo": "La tropa",
             "texto": "Los soldados formados presencian la degradación. Afuera, la multitud gritaba «¡Muerte a los judíos!»: la sospecha sobre un oficial judío se volvió una acusación contra todos."
           }
-        ]
+        ],
+        "ajuste": "contener"
       }
     }
   ],

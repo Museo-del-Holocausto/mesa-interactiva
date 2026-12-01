@@ -51,7 +51,8 @@
       "imagen": {
         "src": "images/escalada/mesa/1-estereotipo.jpg",
         "epigrafe": "Caricatura antisemita francesa que representa a los judíos apoderándose del mundo. Rothschild, la familia de banqueros judíos, aparece representada como un demonio que abraza al mundo. Charles Léandre, Le Rire, 1898.",
-        "puntos": []
+        "puntos": [],
+        "ajuste": "contener"
       }
     },
     {

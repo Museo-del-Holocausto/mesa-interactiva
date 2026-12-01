@@ -142,7 +142,8 @@
             "titulo": "Las leyes",
             "texto": "La Ley de Ciudadanía del Reich y la Ley para la Protección de la Sangre, del 15 de septiembre de 1935, con sus decretos del 14 de noviembre."
           }
-        ]
+        ],
+        "ajuste": "contener"
       }
     },
     {
@@ -222,7 +223,8 @@
             "titulo": "Antes, en Polonia",
             "texto": "En la Polonia ocupada, desde noviembre de 1939 los judíos fueron obligados a llevar un brazalete blanco con una estrella azul."
           }
-        ]
+        ],
+        "ajuste": "contener"
       }
     },
     {
@@ -290,7 +292,8 @@
             "titulo": "«En total: más de 11.000.000»",
             "texto": "Las cifras no eran exactas, pero funcionaron como un objetivo de exterminio."
           }
-        ]
+        ],
+        "ajuste": "contener"
       }
     }
   ],

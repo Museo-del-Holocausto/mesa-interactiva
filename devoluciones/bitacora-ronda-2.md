@@ -173,3 +173,7 @@ Devoluciones de Bruno (11/11, 20/11 y 25/11) y de Fede (20/11). Los pedidos de F
 
 **34. Mapas de 1947 y 1967 con la estética de la mesa**
 - Los mapas que pegó Bruno (uno de BBC Mundo con su marca) no iban con la mesa. Se reemplazaron por mapas con licencia libre de Wikimedia Commons (partición de 1947, sobre un original de la CIA de dominio público; territorios de 1967, CC BY-SA), recoloreados con la paleta y la tipografía de la mesa. Las fronteras son las del original. El crédito figura en el epígrafe.
+
+**35. Recuadro único para las imágenes (Ejes 3 a 6) e Iom Kipur**
+- Todas las imágenes al costado del texto ocupan ahora el mismo recuadro 4:3, con «Ampliar» siempre en la misma esquina. Las fotos llenan el recuadro; documentos, mapas y grabados entran completos sobre fondo oscuro.
+- Iom Kipur: foto de la batalla del Valle de las Lágrimas (Fuerzas de Defensa de Israel, CC BY-SA 2.0).

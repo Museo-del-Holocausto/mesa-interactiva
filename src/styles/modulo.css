@@ -6439,3 +6439,21 @@
   font-weight: 400;
   color: var(--ink-100);
 }
+
+/* --- recuadro fijo para la foto al lado (Ejes 3 a 6) -----------------------
+   Todas las imágenes ocupan el mismo recuadro 4:3, así «Ampliar» queda siempre
+   en la misma esquina. Las fotos lo llenan; documentos y mapas entran enteros. */
+.mit[data-foto-layout='lado'] .mit__figura:not([data-cita='true']) { display: block; width: 600px; max-width: none; }
+.mit[data-foto-layout='lado'] .mit__figura:not([data-cita='true']) .mit__foto {
+  width: 600px;
+  height: 450px;
+  background: var(--ink-700);
+}
+.mit[data-foto-layout='lado'] .mit__figura:not([data-cita='true']) .mit__foto img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+.mit[data-foto-layout='lado'] .mit__figura[data-ajuste='contener'] .mit__foto img { object-fit: contain; }
+.mit[data-foto-layout='lado'] .mit__figura:not([data-cita='true']) figcaption { display: block; }

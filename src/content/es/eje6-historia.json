@@ -18,7 +18,6 @@
   },
   "fotoLayout": "lado",
   "visor": true,
-  "imagenesPendientes": true,
   "bloques": [
     {
       "k": "origen",
@@ -50,7 +49,8 @@
       "imagen": {
         "epigrafe": "Theodor Herzl.",
         "puntos": [],
-        "src": "images/historia6/mesa/1896-herzl.jpg"
+        "src": "images/historia6/mesa/1896-herzl.jpg",
+        "encuadre": "50% 28%"
       }
     },
     {
@@ -63,7 +63,8 @@
       "imagen": {
         "epigrafe": "Arthur Balfour y su carta a Lord Rothschild del 2 de noviembre de 1917, conocida como la Declaración Balfour.",
         "puntos": [],
-        "src": "images/historia6/mesa/1917-balfour.jpg"
+        "src": "images/historia6/mesa/1917-balfour.jpg",
+        "ajuste": "contener"
       }
     },
     {
@@ -76,7 +77,8 @@
       "imagen": {
         "epigrafe": "Plan de partición de la ONU, 1947: en ámbar, el Estado árabe; en verde, el Estado judío; Jerusalén, bajo administración internacional. Mapa adaptado de Wikimedia Commons, sobre un original de la CIA (dominio público).",
         "puntos": [],
-        "src": "images/historia6/mesa/1947-particion-mapa.jpg"
+        "src": "images/historia6/mesa/1947-particion-mapa.jpg",
+        "ajuste": "contener"
       }
     },
     {
@@ -89,7 +91,8 @@
       "imagen": {
         "epigrafe": "Israel (en verde) y los territorios que pasó a controlar después de la Guerra de los Seis Días (en ámbar). Mapa adaptado de Wikimedia Commons (CC BY-SA).",
         "puntos": [],
-        "src": "images/historia6/mesa/1967-seis-dias-mapa.jpg"
+        "src": "images/historia6/mesa/1967-seis-dias-mapa.jpg",
+        "ajuste": "contener"
       }
     },
     {
@@ -100,8 +103,9 @@
       "origen": "En 1973, durante el Día del Perdón, festividad sagrada para el judaísmo, Egipto y Siria lanzaron un ataque coordinado contra Israel. A pesar de la sorpresa, Israel logró detener la ofensiva y la guerra terminó con un alto el fuego mediado por las Naciones Unidas.",
       "eje": "1973",
       "imagen": {
-        "epigrafe": "",
-        "puntos": []
+        "epigrafe": "Batalla en los Altos del Golán, en la zona que después se llamó Valle de las Lágrimas, octubre de 1973. Foto: Fuerzas de Defensa de Israel (CC BY-SA 2.0).",
+        "puntos": [],
+        "src": "images/historia6/mesa/1973-iom-kipur.jpg"
       }
     },
     {

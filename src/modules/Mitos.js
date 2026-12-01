@@ -393,6 +393,10 @@ export class Mitos {
     img.hidden = !src;
     if (pendiente) this.#set('epigrafe', m.imagen?.epigrafe ?? '');
     figura.querySelector('.mit__ampliar').hidden = !src || !this.#data.visor;
+    // Recuadro fijo 4:3: las fotos lo llenan (con un encuadre opcional) y los
+    // documentos y mapas entran completos sobre fondo oscuro.
+    figura.dataset.ajuste = m.imagen?.ajuste === 'contener' ? 'contener' : 'cubrir';
+    img.style.objectPosition = m.imagen?.encuadre ?? '';
     if (!src) return;
     img.src = fotoDe(src);
     figura.querySelector('.mit__fondo').style.backgroundImage = `url("${img.src}")`;
