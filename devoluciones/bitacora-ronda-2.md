@@ -13,3 +13,8 @@ Casos en los que aplicar el texto literal de las sugerencias (Docs, 23/10 al 1/1
 - Pedido: Fede (16/9) señaló que «cometió un delito» era un ejemplo demasiado negativo. Bruno (23/10) lo cambió por «tiene facilidad para las matemáticas» y reescribió las opciones, pero no el mensaje que aparece al responder.
 - Problema: el mensaje seguía diciendo «Las personas son responsables de sus actos. Los grupos no tienen una culpa colectiva.», que hablaba del delito.
 - Qué se hizo: nuevo mensaje, redactado por nosotros: «Una característica de una persona no habla de todo un grupo. Ni para bien ni para mal.»
+
+**3. La definición aparecía dos veces con distinto orden**
+- Pedido: Bruno (23/10) reescribió la definición de la pantalla 1: «…discriminación, hostilidad y odio dirigido…».
+- Problema: el subtítulo del eje en el menú tenía otra versión, «…discriminación, odio y hostilidad dirigida…», y se ven una atrás de la otra.
+- Qué se hizo: el menú usa ahora la redacción de Bruno.
