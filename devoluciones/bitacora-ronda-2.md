@@ -164,3 +164,9 @@ Devoluciones de Bruno (11/11, 20/11 y 25/11) y de Fede (20/11). Los pedidos de F
 - Punto 3: «¿Criticar a Israel es antisemitismo?» y su texto nuevo (Bruno).
 - Escala: los criterios «Cuándo se acerca al antisemitismo» ahora se ven más grandes y con color (Bruno: «que sea más visible»).
 - «¿Qué está criticando?»: sale la pregunta de los asentamientos (Bruno); quedan cinco.
+
+**33. Imágenes de la línea de tiempo del Eje 6**
+- Se cargaron las imágenes que pegó Bruno: grabado del pogromo de Kiev (1881), Herzl, Balfour y su declaración (dominio público); mapa de la partición (Wikimedia Commons); Camp David y Oslo (fotos de la Casa Blanca, dominio público).
+- A confirmar derechos: el mapa de la Guerra de los Seis Días es de BBC Mundo; las fotos de Khaled Meshaal (2006) y del 7 de octubre son de prensa, sin crédito conocido.
+- Guerra de Iom Kipur: la foto que pegó Bruno es de Getty Images y trae el epígrafe de la BBC impreso encima. No se usó; queda «Imagen pendiente». Alternativa libre: «The Bloody Valley of Tears Battle», del archivo de las Fuerzas de Defensa de Israel en Wikimedia Commons (CC BY-SA 2.0).
+- Punto 2 (antisionismo): Bruno pegó una ilustración editorial del medio The Objective, con su marca. No se usó: es una obra con derechos y la parte de definiciones no lleva imágenes.

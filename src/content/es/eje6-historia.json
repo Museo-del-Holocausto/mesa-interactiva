@@ -35,8 +35,9 @@
       "origen": "A fines del siglo XIX se desarrollaron pogromos antijudíos en el Imperio ruso, que impulsaron la emigración judía hacia lo que se conocía como Palestina, en ese momento parte del Imperio otomano.",
       "eje": "1881",
       "imagen": {
-        "epigrafe": "Pogromo de Kiev, 1881.",
-        "puntos": []
+        "epigrafe": "Pogromo en Kiev, 1881. Grabado de la época.",
+        "puntos": [],
+        "src": "images/historia6/mesa/1881-pogromo.jpg"
       }
     },
     {
@@ -48,7 +49,8 @@
       "eje": "1896",
       "imagen": {
         "epigrafe": "Theodor Herzl.",
-        "puntos": []
+        "puntos": [],
+        "src": "images/historia6/mesa/1896-herzl.jpg"
       }
     },
     {
@@ -59,8 +61,9 @@
       "origen": "En el marco de la Primera Guerra Mundial, el Reino Unido apoyó el establecimiento de un hogar nacional judío en Palestina, contemplando los derechos civiles y religiosos de sus comunidades no judías. El secretario de Relaciones Exteriores británico, Arthur Balfour, fue quien extendió la promesa a los líderes sionistas.\nDespués de la Primera Guerra Mundial y la disolución del Imperio otomano, Medio Oriente se dividió en mandatos franceses y británicos. La zona de Palestina quedó en manos del Imperio británico, y se estableció el Mandato Británico de Palestina.",
       "eje": "1917",
       "imagen": {
-        "epigrafe": "Arthur Balfour y la declaración del 2 de noviembre de 1917.",
-        "puntos": []
+        "epigrafe": "Arthur Balfour y su carta a Lord Rothschild del 2 de noviembre de 1917, conocida como la Declaración Balfour.",
+        "puntos": [],
+        "src": "images/historia6/mesa/1917-balfour.jpg"
       }
     },
     {
@@ -71,8 +74,9 @@
       "origen": "Después del asesinato sistemático de seis millones de judíos por la Alemania nazi, se reforzó el reclamo de un Estado judío. La recién conformada Organización de las Naciones Unidas aprobó en 1947 la resolución 181, que establecía la partición del Mandato Británico en un Estado judío y otro árabe. Los líderes sionistas aceptaron el plan, pero los líderes árabes lo rechazaron. En 1948 se proclamó el Estado de Israel. En respuesta, una coalición de países árabes comenzó una guerra que terminaría con la victoria israelí.",
       "eje": "1947",
       "imagen": {
-        "epigrafe": "Plan de partición de la ONU, 1947.",
-        "puntos": []
+        "epigrafe": "Plan de partición de la ONU, 1947: en amarillo, el Estado árabe; en naranja, el Estado judío; Jerusalén, bajo administración internacional. Mapa: Wikimedia Commons.",
+        "puntos": [],
+        "src": "images/historia6/mesa/1947-particion.jpg"
       }
     },
     {
@@ -83,8 +87,9 @@
       "origen": "En 1967, ante la certeza de un inminente ataque aéreo egipcio, comenzó una guerra entre Israel y Egipto, Jordania y Siria. En apenas seis días, Israel logró una victoria total sobre los ejércitos árabes y pasó a controlar la península del Sinaí, Gaza, Cisjordania, los Altos del Golán y Jerusalén oriental.",
       "eje": "1967",
       "imagen": {
-        "epigrafe": "",
-        "puntos": []
+        "epigrafe": "Antes y después de la Guerra de los Seis Días. Mapa: BBC Mundo.",
+        "puntos": [],
+        "src": "images/historia6/mesa/1967-seis-dias.jpg"
       }
     },
     {
@@ -108,7 +113,8 @@
       "eje": "1978",
       "imagen": {
         "epigrafe": "El presidente de Egipto, Anwar el-Sadat; el presidente de Estados Unidos, Jimmy Carter, y el primer ministro de Israel, Menájem Beguín.",
-        "puntos": []
+        "puntos": [],
+        "src": "images/historia6/mesa/1978-camp-david.jpg"
       }
     },
     {
@@ -120,7 +126,8 @@
       "eje": "1993",
       "imagen": {
         "epigrafe": "Itzhak Rabin, Bill Clinton y Yasser Arafat durante los Acuerdos de Oslo, 13 de septiembre de 1993.",
-        "puntos": []
+        "puntos": [],
+        "src": "images/historia6/mesa/1993-oslo.jpg"
       }
     },
     {
@@ -132,7 +139,8 @@
       "eje": "2005",
       "imagen": {
         "epigrafe": "Khaled Meshaal, exlíder del Buró Político de Hamás, saluda después del triunfo en las elecciones legislativas de 2006.",
-        "puntos": []
+        "puntos": [],
+        "src": "images/historia6/mesa/2006-hamas.jpg"
       }
     },
     {
@@ -143,8 +151,9 @@
       "origen": "Durante la presidencia de Donald Trump en Estados Unidos, el gobierno israelí avanzó con un proceso de normalización de relaciones con varios países árabes: Emiratos Árabes Unidos, Bahréin, Marruecos y Sudán. Israel también se acercó a un posible acuerdo con Arabia Saudí, pero esto quedó truncado por el ataque terrorista de Hamás del 7 de octubre de 2023 y el comienzo de una nueva guerra en Gaza a partir de la masacre.",
       "eje": "2020",
       "imagen": {
-        "epigrafe": "",
-        "puntos": []
+        "epigrafe": "Autos atacados y abandonados en el sur de Israel después del ataque de Hamás del 7 de octubre de 2023.",
+        "puntos": [],
+        "src": "images/historia6/mesa/2023-7-octubre.jpg"
       }
     }
   ],
