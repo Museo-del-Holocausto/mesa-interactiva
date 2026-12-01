@@ -1,0 +1,156 @@
+{
+  "id": "eje-6-historia",
+  "title": "Del sionismo a hoy",
+  "ui": {
+    "hint": "Deslizá el marcador para recorrer",
+    "reveal": "Seguir",
+    "read": "Leído",
+    "of": "de",
+    "pending": "Este momento todavía no tiene texto.",
+    "imagePending": "Imagen pendiente",
+    "creditPending": "Fuente y crédito a definir",
+    "expand": "Ampliar",
+    "close": "Cerrar",
+    "puntosHint": ""
+  },
+  "categorias": {
+    "his": "Historia"
+  },
+  "fotoLayout": "lado",
+  "visor": true,
+  "imagenesPendientes": true,
+  "bloques": [
+    {
+      "k": "origen",
+      "rot": "Qué pasó",
+      "icono": "scroll-text"
+    }
+  ],
+  "mitos": [
+    {
+      "y": 1881,
+      "era": "1881",
+      "cat": "his",
+      "frase": "Antecedentes",
+      "origen": "A fines del siglo XIX se desarrollaron pogromos antijudíos en el Imperio ruso, que impulsaron la emigración judía hacia lo que se conocía como Palestina, en ese momento parte del Imperio otomano.",
+      "eje": "1881",
+      "imagen": {
+        "epigrafe": "Pogromo de Kiev, 1881.",
+        "puntos": []
+      }
+    },
+    {
+      "y": 1896,
+      "era": "1896 – 1897",
+      "cat": "his",
+      "frase": "Herzl y las aliot",
+      "origen": "El periodista Theodor Herzl publicó el libro «El Estado judío» en 1896, después de presenciar el caso Dreyfus en Francia: un militar judío acusado falsamente de traición. Esto convenció a Herzl de que era necesario conformar un Estado para los judíos, en un contexto de surgimiento de los Estados-nación modernos en Europa. Un año más tarde se fundó la Organización Sionista Mundial, después de un congreso en Basilea, y comenzaron las oleadas de inmigración a Palestina.",
+      "eje": "1896",
+      "imagen": {
+        "epigrafe": "Theodor Herzl.",
+        "puntos": []
+      }
+    },
+    {
+      "y": 1917,
+      "era": "1917",
+      "cat": "his",
+      "frase": "Balfour y el Mandato británico",
+      "origen": "En el marco de la Primera Guerra Mundial, el Reino Unido apoyó el establecimiento de un hogar nacional judío en Palestina, contemplando los derechos civiles y religiosos de sus comunidades no judías. El secretario de Relaciones Exteriores británico, Arthur Balfour, fue quien extendió la promesa a los líderes sionistas.\nDespués de la Primera Guerra Mundial y la disolución del Imperio otomano, Medio Oriente se dividió en mandatos franceses y británicos. La zona de Palestina quedó en manos del Imperio británico, y se estableció el Mandato Británico de Palestina.",
+      "eje": "1917",
+      "imagen": {
+        "epigrafe": "Arthur Balfour y la declaración del 2 de noviembre de 1917.",
+        "puntos": []
+      }
+    },
+    {
+      "y": 1948,
+      "era": "1947 – 1948",
+      "cat": "his",
+      "frase": "Creación de Israel",
+      "origen": "Después del asesinato sistemático de seis millones de judíos por la Alemania nazi, se reforzó el reclamo de un Estado judío. La recién conformada Organización de las Naciones Unidas aprobó en 1947 la resolución 181, que establecía la partición del Mandato Británico en un Estado judío y otro árabe. Los líderes sionistas aceptaron el plan, pero los líderes árabes lo rechazaron. En 1948 se proclamó el Estado de Israel. En respuesta, una coalición de países árabes comenzó una guerra que terminaría con la victoria israelí.",
+      "eje": "1947",
+      "imagen": {
+        "epigrafe": "Plan de partición de la ONU, 1947.",
+        "puntos": []
+      }
+    },
+    {
+      "y": 1967,
+      "era": "1967",
+      "cat": "his",
+      "frase": "Guerra de los Seis Días",
+      "origen": "En 1967, ante la certeza de un inminente ataque aéreo egipcio, comenzó una guerra entre Israel y Egipto, Jordania y Siria. En apenas seis días, Israel logró una victoria total sobre los ejércitos árabes y pasó a controlar la península del Sinaí, Gaza, Cisjordania, los Altos del Golán y Jerusalén oriental.",
+      "eje": "1967",
+      "imagen": {
+        "epigrafe": "",
+        "puntos": []
+      }
+    },
+    {
+      "y": 1973,
+      "era": "1973",
+      "cat": "his",
+      "frase": "Guerra de Iom Kipur",
+      "origen": "En 1973, durante el Día del Perdón, festividad sagrada para el judaísmo, Egipto y Siria lanzaron un ataque coordinado contra Israel. A pesar de la sorpresa, Israel logró detener la ofensiva y la guerra terminó con un alto el fuego mediado por las Naciones Unidas.",
+      "eje": "1973",
+      "imagen": {
+        "epigrafe": "",
+        "puntos": []
+      }
+    },
+    {
+      "y": 1978,
+      "era": "1978",
+      "cat": "his",
+      "frase": "Camp David",
+      "origen": "En 1978, con la mediación de Estados Unidos, Egipto e Israel firmaron los Acuerdos de Camp David, que llevaron al tratado de paz de 1979. Israel se retiró de la península del Sinaí y Egipto se convirtió en el primer país árabe en reconocer a Israel y firmar la paz.",
+      "eje": "1978",
+      "imagen": {
+        "epigrafe": "El presidente de Egipto, Anwar el-Sadat; el presidente de Estados Unidos, Jimmy Carter, y el primer ministro de Israel, Menájem Beguín.",
+        "puntos": []
+      }
+    },
+    {
+      "y": 1993,
+      "era": "1993",
+      "cat": "his",
+      "frase": "Oslo",
+      "origen": "En 1993, bajo el liderazgo de Itzhak Rabin, Israel y la Organización para la Liberación de Palestina, encabezada por Yasser Arafat, establecieron un marco común para trabajar en un acuerdo de paz y en la consolidación de un autogobierno palestino, con la creación de la Autoridad Nacional Palestina (ANP). A cambio, la OLP reconocía al Estado de Israel como un actor legítimo. Un año más tarde, Israel firmó un acuerdo de paz con el Reino de Jordania. En 1995, un israelí extremista asesinó a Rabin, y el proceso de paz quedó herido de manera decisiva.",
+      "eje": "1993",
+      "imagen": {
+        "epigrafe": "Itzhak Rabin, Bill Clinton y Yasser Arafat durante los Acuerdos de Oslo, 13 de septiembre de 1993.",
+        "puntos": []
+      }
+    },
+    {
+      "y": 2005,
+      "era": "2005 – 2007",
+      "cat": "his",
+      "frase": "Retirada de Gaza",
+      "origen": "En 2005, el primer ministro israelí Ariel Sharon avanzó con la retirada de Gaza y desmanteló los últimos asentamientos judíos en la Franja. Su intención era abrir una negociación para la creación de un Estado palestino. Sin embargo, en 2006 las elecciones palestinas dieron el triunfo al grupo terrorista Hamás, que en 2007 tomó el control de Gaza, expulsó a los partidarios de la ANP y estableció una dictadura en la Franja.",
+      "eje": "2005",
+      "imagen": {
+        "epigrafe": "Khaled Meshaal, exlíder del Buró Político de Hamás, saluda después del triunfo en las elecciones legislativas de 2006.",
+        "puntos": []
+      }
+    },
+    {
+      "y": 2020,
+      "era": "2020 – 2023",
+      "cat": "his",
+      "frase": "Acuerdos de Abraham y 7 de octubre",
+      "origen": "Durante la presidencia de Donald Trump en Estados Unidos, el gobierno israelí avanzó con un proceso de normalización de relaciones con varios países árabes: Emiratos Árabes Unidos, Bahréin, Marruecos y Sudán. Israel también se acercó a un posible acuerdo con Arabia Saudí, pero esto quedó truncado por el ataque terrorista de Hamás del 7 de octubre de 2023 y el comienzo de una nueva guerra en Gaza a partir de la masacre.",
+      "eje": "2020",
+      "imagen": {
+        "epigrafe": "",
+        "puntos": []
+      }
+    }
+  ],
+  "closing": {
+    "label": "Contexto",
+    "text": "Un Estado, un gobierno, una ideología y un pueblo no son la misma cosa.",
+    "sub": ""
+  }
+}

@@ -32,6 +32,7 @@ import eje5frenar from '@/content/es/eje5-frenar.json';
 import eje5trivia from '@/content/es/eje5-trivia.json';
 import eje5desmentido from '@/content/es/eje5-desmentido.json';
 import eje6defs from '@/content/es/eje6-definiciones.json';
+import eje6historia from '@/content/es/eje6-historia.json';
 import eje6afirm from '@/content/es/eje6-afirmaciones.json';
 import eje6trivia from '@/content/es/eje6-trivia.json';
 import eje6escala from '@/content/es/eje6-escala.json';
@@ -75,6 +76,7 @@ export const MODULES = {
   'eje-5-alcance': (onExit) => new Alcance(eje5frenar, onExit),
   'eje-5-desmentido': (onExit) => new Desmentido(eje5desmentido, onExit),
   'eje-5-trivia': (onExit) => new Trivia(eje5trivia, onExit),
+  'eje-6-historia': (onExit) => new Mitos(eje6historia, onExit),
   'eje-6-definiciones': (onExit) => new Mitos(eje6defs, onExit),
   'eje-6-afirmaciones': (onExit) => new Mitos(eje6afirm, onExit),
   'eje-6-escala': (onExit) => new Escala(eje6escala, onExit),

@@ -32,25 +32,25 @@
       "y": 1,
       "era": "Punto 1",
       "cat": "def",
-      "frase": "Qué es el sionismo",
-      "origen": "El sionismo es un movimiento nacionalista surgido a fines del siglo XIX que sostuvo que los judíos, además de constituir una comunidad religiosa y cultural, son un pueblo con derecho a la autodeterminación en su tierra histórica.",
+      "frase": "¿Qué es el sionismo?",
+      "origen": "El sionismo es un movimiento de liberación nacional surgido a fines del siglo XIX que sostiene que los judíos, además de constituir una comunidad religiosa y cultural, son un pueblo con derecho a la autodeterminación en su tierra histórica, Israel.",
       "eje": ""
     },
     {
       "y": 2,
       "era": "Punto 2",
       "cat": "def",
-      "frase": "Qué es el antisionismo",
-      "origen": "El antisionismo es la oposición al sionismo o a alguna de sus ideas fundamentales.",
-      "construccion": "Puede adoptar posiciones diferentes: oposición a todo nacionalismo; rechazo a la definición de Israel como Estado judío; crítica a las consecuencias históricas del proyecto sionista para la población palestina; uso de «sionista» como palabra sustituta de «judío». No todas estas posiciones son equivalentes.",
+      "frase": "¿Qué es el antisionismo?",
+      "origen": "El antisionismo es la negación del derecho del pueblo judío a tener un Estado propio.",
+      "construccion": "Puede adoptar posiciones diferentes: oposición a todo nacionalismo; rechazo a la definición de Israel como Estado judío; uso de «sionista» como palabra sustituta de «judío». Se expresó como rechazo a la existencia de Israel en 1948 y también después. Para reconocer cuándo se vuelve antisemitismo se suelen usar tres criterios: demonización, deslegitimación y doble estándar.",
       "eje": ""
     },
     {
       "y": 3,
       "era": "Punto 3",
       "cat": "lim",
-      "frase": "Dónde se cruza una línea",
-      "origen": "Criticar a un gobierno, una política o una ideología no es, por sí mismo, antisemitismo. Se vuelve antisemita cuando se responsabiliza a todos los judíos, se usan conspiraciones o se ataca a personas e instituciones judías por acciones de Israel.",
+      "frase": "¿Criticar a Israel es antisemitismo?",
+      "origen": "Criticar a un gobierno israelí, sus políticas o a la ideología sionista no es, por sí mismo, antisemitismo. Se vuelve antisemita cuando se responsabiliza a todos los judíos, se reproducen conspiraciones o se ataca a personas e instituciones judías por acciones llevadas a cabo por Israel.",
       "construccion": "Se cruza una línea cuando se responsabiliza a todos los judíos por Israel; se exige a una persona judía que responda por un gobierno; se usan mitos antisemitas clásicos para hablar de Israel; se afirma que los judíos controlan gobiernos, medios o finanzas; se amenaza a personas o instituciones judías por hechos ocurridos en Medio Oriente.",
       "eje": ""
     },

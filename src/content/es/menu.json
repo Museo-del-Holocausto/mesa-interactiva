@@ -191,10 +191,17 @@
       "id": "eje-6",
       "number": "06",
       "mode": "decidir",
-      "title": "Antisionismo y antisemitismo",
+      "title": "Sionismo, antisemitismo moderno y el conflicto israelí-palestino",
       "subtitle": "Un Estado, un gobierno, una ideología y un pueblo no son la misma cosa.",
-      "volume": "4 partes",
+      "volume": "5 partes",
       "children": [
+        {
+          "id": "eje-6-historia",
+          "module": "eje-6-historia",
+          "eyebrow": "Eje 6 · Del sionismo a hoy",
+          "title": "Del sionismo a hoy",
+          "subtitle": "Diez momentos, de los pogromos de 1881 al 7 de octubre de 2023."
+        },
         {
           "id": "eje-6-definiciones",
           "module": "eje-6-definiciones",
@@ -214,12 +221,12 @@
           "module": "eje-6-criticando",
           "eyebrow": "Eje 6 · ¿Qué está criticando?",
           "title": "¿Qué está criticando?",
-          "subtitle": "Seis frases. Cada una critica algo distinto."
+          "subtitle": "Cinco frases. Cada una critica algo distinto."
         },
         {
           "id": "eje-6-trivia",
           "module": "eje-6-trivia",
-          "eyebrow": "Antisionismo y antisemitismo · Lo que acabás de ver",
+          "eyebrow": "Eje 6 · Lo que acabás de ver",
           "title": "Lo que acabás de ver",
           "subtitle": "Preguntas de repaso sobre lo que acabás de recorrer."
         }

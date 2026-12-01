@@ -139,3 +139,28 @@ Devoluciones de Fede (23/10 y 28/10) y de Bruno (28/10). En los rótulos de los 
 - Problema: las fotos sueltas no se entendían (un detenido, un cementerio, gente alrededor de un avión). Bruno no indicó de qué nota salía cada una.
 - Qué se hizo: misma ficha que las citas, con la foto arriba. Nivel 7: la frase de la amenaza, del texto de Bruno (falta identificar la nota de origen). Nivel 8: titular de NPR del 27/2/2017, traducido. Nivel 9: «¡Todos al aeropuerto!», el mensaje de Telegram que convocó a la multitud a las 19:01, según la reconstrucción de The Independent.
 - Pendiente: la nota de origen del nivel 7, y reemplazar la foto del cementerio por una del Servicio de Parques Nacionales de EE. UU. (NPS), que es de dominio público.
+
+## Eje 6 — Sionismo, antisemitismo moderno y el conflicto israelí-palestino
+
+Devoluciones de Bruno (11/11, 20/11 y 25/11) y de Fede (20/11). Los pedidos de Fede de la ronda 1 (sacar la parte 2 «Siete afirmaciones» y el punto 5) ya estaban aplicados.
+
+**29. Línea de tiempo nueva, antes de las definiciones**
+- Pedido: Bruno pidió «sumar contexto histórico antes (Basilea, Balfour, 1948, Seis Días, Oslo…)». Fede (20/11) escribió el texto de la línea de tiempo y Bruno (25/11) sumó imágenes.
+- Qué se hizo: módulo nuevo, «Del sionismo a hoy», con diez momentos (1881 a 2023), como primera parte del eje. Texto de Fede, con correcciones de ortografía y mayúsculas. El título del módulo es nuestro.
+- Imágenes: Bruno pegó fotos y documentos reales (grabado del pogromo de Kiev, retrato de Herzl, Balfour y su declaración, mapa de la partición, Camp David, Oslo, etc.). Hasta extraerlas del documento, la pantalla muestra «Imagen pendiente».
+
+**30. Correcciones de datos en la línea de tiempo (a validar por Bruno)**
+- Camp David: el texto decía que los Acuerdos de 1978 fueron «un tratado de paz». Fueron el marco que llevó al tratado de 1979 (fecha que ya figura en otras partes del eje). Se corrigió: «…que llevaron al tratado de paz de 1979».
+- Gaza: Hamás ganó las elecciones en 2006, pero tomó el control de Gaza y expulsó a la ANP en 2007. Se corrigió la fecha.
+- Seis Días: «ante la certeza de un inminente ataque aéreo egipcio» se dejó literal. Es una caracterización que los historiadores discuten; conviene que Bruno la revise.
+
+**31. Definición de antisionismo y los tres criterios**
+- Pedido: Bruno (11/11) pidió definirlo como «la negación del derecho del pueblo judío de tener un estado propio», sacar «crítica a las consecuencias históricas del proyecto sionista para la población palestina» y «No todas estas posiciones son equivalentes», y sumar «demonización, deslegitimación y doble estándar» y «rechazo en 1948 y posteriormente», con la ADL como fuente.
+- Qué se hizo: definición de Bruno. Las dos últimas ideas las redactamos nosotros: «Se expresó como rechazo a la existencia de Israel en 1948 y también después. Para reconocer cuándo se vuelve antisemitismo se suelen usar tres criterios: demonización, deslegitimación y doble estándar.» A validar.
+- Pendiente: Bruno pidió que el rótulo diga «Qué es» en lugar de «Qué dice». El rótulo es el mismo para los cuatro puntos y en el punto 3 («¿Criticar a Israel es antisemitismo?») «Qué es» no funciona; se dejó «Qué dice».
+
+**32. Otros cambios**
+- Título del eje: «Sionismo, antisemitismo moderno y el conflicto israelí-palestino» (Bruno).
+- Punto 3: «¿Criticar a Israel es antisemitismo?» y su texto nuevo (Bruno).
+- Escala: los criterios «Cuándo se acerca al antisemitismo» ahora se ven más grandes y con color (Bruno: «que sea más visible»).
+- «¿Qué está criticando?»: sale la pregunta de los asentamientos (Bruno); quedan cinco.

@@ -6429,3 +6429,13 @@
 .mit__cita { width: 560px; padding-right: 44px; padding-left: 48px; }
 .mit__citafoto { margin: 0 -44px 4px -48px; }
 .mit__figura[data-cita='true'] .mit__ampliar { top: 14px; bottom: auto; }
+
+/* Eje 6: los criterios de la escala, más visibles (pedido de Bruno). */
+.esc__criterios { --lim: #f0b64f; }
+.esc__criterios .esc__k { color: var(--lim); font-size: 20px; }
+.esc__criterios li {
+  border-left: 3px solid var(--lim);
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--ink-100);
+}
