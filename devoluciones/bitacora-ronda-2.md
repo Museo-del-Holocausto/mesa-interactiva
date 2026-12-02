@@ -207,3 +207,31 @@ Devoluciones de Bruno (11/11 y 1/12). Lo pedido por Fede en la ronda 1 (sacar el
 - Roblox (afirmación 2) y la publicación de Tagesschau sobre Gauland (afirmación 3): se muestran al costado de la explicación.
 - No se usaron: la ilustración de la portada del documento (generada con IA) y la miniatura de YouTube del juicio Irving-Lipstadt (tiene texto encima). Bruno pidió una foto de Lipstadt: falta conseguir una con licencia libre.
 - Caso «Símbolos nazis… o propaganda»: los afiches «La GestaPRO» aluden a un partido político argentino. Es un buen ejemplo de banalización, pero en una mesa de museo puede leerse como toma de posición partidaria; a decidir por el museo.
+
+## Eje 8 — El 7 de octubre de 2023
+
+Devoluciones de Prensa (Fede, 25/11) y cuatro imágenes de Bruno (1/12). Se aplicaron los cambios de texto y las partes que se sacan; el contenido nuevo pedido sin texto queda pendiente.
+
+**41. Cambios de redacción aplicados**
+- Bajada del eje: «invadiendo el territorio israelí»; «251 fueron secuestradas, la mayoría, civiles»; se suma «Hubo torturas, violaciones y familias enteras fueron masacradas en sus hogares».
+- «Hombres armados», «grupos armados» y «principales grupos atacantes» pasan a «terroristas»; en «Nombrar los hechos», «otras milicias palestinas». La conclusión de la ONU (cierre de «El día») sigue diciendo «grupos armados» porque es la formulación de la Comisión.
+- «Recordar a las personas» pasa a «Honrar a las víctimas»; se suma «judíos, cristianos, musulmanes y de otras religiones». «Impedir» pasa a «perjudicar».
+- El día: «comenzó», «separa»; a las 10:00, «refugios antiaéreos, comunes en Israel» y «Muchas familias son asesinadas en sus refugios. Algunas de ellas, quemadas vivas»; a las 23:00, «y secuestradas», el ataque de Hezbollah al día siguiente y el control del territorio en 48 horas.
+- «Catorce vidas» pasa a «Catorce historias».
+- Antisemitismo: «Amenazas y agresiones, físicas y virtuales» con el texto de hostigamiento; «cementerios»; «Celebración del asesinato de judíos»; «Negación, distorsión o justificación»; «Reedición de las teorías conspirativas», con «doble lealtad»; «todos los judíos del mundo».
+
+**42. Partes que se sacan**
+- Antes de entrar: «Diferenciar · Responsables y civiles» y «Reconocer · Los dos dolores». Quedan dos principios.
+- Antisemitismo: «Hostigamiento por identidad» (se fusionó con «Amenazas y agresiones») y «Dónde está el límite · Cinco casos». Quedan seis formas.
+- Para revisar con el museo: el cierre de «Las cifras» todavía dice «Diferenciar a los responsables…» y «Reconocer tanto el trauma israelí y judío como el sufrimiento de los civiles palestinos», que eran los principios que se sacaron. El cierre de Antisemitismo («Del mismo modo, ningún palestino…») se mantiene.
+- Una sugerencia «Eliminar párrafo» no indica de qué párrafo se trata en la notificación; no se aplicó.
+
+**43. Contenido pedido sin texto (pendiente del museo)**
+- Historias de heroísmo, la lista de todos los nombres y sumar a Iair Horn, Clara y Luis Har e Inés Grimland a las historias.
+- Un último punto sobre esperanza, solidaridad y la lucha por los secuestrados (Antisemitismo).
+- «Sumar otra referencia» (13:00, Nir Oz).
+- Comentarios: «rehenes: revisar» y «pensar en agregar informe del parlamento británico» (cierre de «El día»); «sumar fotos y ejemplos» (formas de antisemitismo).
+
+**44. Imágenes de Bruno (pendientes)**
+- Un mapa de las comunidades atacadas con círculos verdes marcados a mano (Las comunidades atacadas), dos fotos del público y las carpas de Nova (Los números) y una foto del memorial de Nova (cierre de Los números).
+- No se incorporaron: esas pantallas no tienen hoy un lugar para imágenes generales y hay que diseñarlo. El mapa es una infografía de prensa de baja resolución; ninguna trae fuente ni licencia. Copias guardadas en `public/images/originales/eje8-bruno/`.

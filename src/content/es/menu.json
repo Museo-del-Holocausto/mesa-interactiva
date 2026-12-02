@@ -262,7 +262,7 @@
       "number": "08",
       "mode": "explorar",
       "title": "El 7 de octubre de 2023",
-      "subtitle": "En la mañana del 7 de octubre de 2023, Hamás encabezó un ataque coordinado desde la Franja de Gaza, en el que participaron también otros grupos terroristas palestinos. Alrededor de 1.200 personas fueron asesinadas y 251 fueron secuestradas. La mayoría de las personas asesinadas eran civiles.",
+      "subtitle": "En la mañana del 7 de octubre de 2023, Hamás encabezó un ataque coordinado, invadiendo el territorio israelí desde la Franja de Gaza, en el que participaron también otros grupos terroristas palestinos. Alrededor de 1.200 personas fueron asesinadas y 251 fueron secuestradas, la mayoría, civiles. Hubo torturas, violaciones y familias enteras fueron masacradas en sus hogares.",
       "volume": "8 partes",
       "children": [
         {
@@ -319,8 +319,8 @@
         {
           "id": "eje-8-vidas",
           "module": "eje-8-vidas",
-          "eyebrow": "Eje 8 · Catorce vidas",
-          "title": "Catorce vidas",
+          "eyebrow": "Eje 8 · Catorce historias",
+          "title": "Catorce historias",
           "subtitle": "Quiénes eran, qué hacían y qué les gustaba."
         },
         {
@@ -328,7 +328,7 @@
           "module": "eje-8-antisemitismo",
           "eyebrow": "Eje 8 · El aumento del antisemitismo",
           "title": "El aumento del antisemitismo",
-          "subtitle": "Las denuncias, las formas que tomó y dónde está el límite."
+          "subtitle": "Las denuncias y las formas que tomó."
         }
       ]
     },

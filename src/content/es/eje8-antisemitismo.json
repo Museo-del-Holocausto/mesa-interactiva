@@ -36,29 +36,32 @@
       "id": "formas",
       "icono": "layers",
       "rot": "Cómo se manifestó",
-      "sub": "Siete formas",
+      "sub": "Seis formas",
       "items": [
-        { "titulo": "Amenazas y agresiones", "texto": "Contra personas judías." },
-        { "titulo": "Ataques a instituciones", "texto": "Ataques o pintadas en sinagogas, escuelas y espacios comunitarios." },
-        { "titulo": "Celebración del asesinato", "texto": "Celebración o justificación del asesinato de civiles." },
-        { "titulo": "Negación del ataque", "texto": "Negación o distorsión de lo ocurrido el 7 de octubre." },
-        { "titulo": "Estereotipos antiguos", "texto": "Uso de antiguos estereotipos sobre conspiración, poder, dinero o control." },
-        { "titulo": "Responsabilidad colectiva", "texto": "Responsabilización de todos los judíos por las decisiones del Gobierno de Israel." },
-        { "titulo": "Hostigamiento por identidad", "texto": "Hostigamiento a personas por símbolos, vestimenta o identidad judía." }
-      ]
-    },
-    {
-      "id": "limite",
-      "icono": "octagon-alert",
-      "rot": "Dónde está el límite",
-      "sub": "Cinco casos",
-      "encabezado": "Criticar las decisiones de un Gobierno no es, por sí mismo, antisemitismo. La crítica a las políticas del Estado de Israel forma parte del debate político legítimo. Se cruza un límite cuando:",
-      "items": [
-        { "titulo": "Se atribuyen esas decisiones a todos los judíos." },
-        { "titulo": "Se amenaza o agrede a una persona por ser judía." },
-        { "titulo": "Se utilizan mitos antisemitas." },
-        { "titulo": "Se niega a los judíos la condición de personas o se justifica su asesinato." },
-        { "titulo": "Se ataca una institución judía por acciones realizadas por un Estado." }
+        {
+          "titulo": "Amenazas y agresiones, físicas y virtuales",
+          "texto": "Hostigamiento y ataques a personas por símbolos, vestimenta o identidad judía."
+        },
+        {
+          "titulo": "Ataques a instituciones",
+          "texto": "Ataques o pintadas en sinagogas, escuelas, cementerios y espacios comunitarios."
+        },
+        {
+          "titulo": "Celebración del asesinato",
+          "texto": "Celebración del asesinato de judíos."
+        },
+        {
+          "titulo": "Negación del ataque",
+          "texto": "Negación, distorsión o justificación de lo ocurrido el 7 de octubre."
+        },
+        {
+          "titulo": "Reedición de las teorías conspirativas",
+          "texto": "Uso de antiguos estereotipos sobre doble lealtad, conspiración, poder, dinero o control."
+        },
+        {
+          "titulo": "Responsabilidad colectiva",
+          "texto": "Responsabilización de todos los judíos del mundo por las decisiones del Gobierno de Israel."
+        }
       ]
     }
   ],
